@@ -178,14 +178,14 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "DudeFilms",
     "internalName": "DudeFilms",
     "authors": [
       "Phisher98"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 148319,
+    "fileSize": 152511,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -194,19 +194,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0eef9e1b147d8410c263efb32611949d79a804796c759b05fbd8bd8c3cec7665"
+    "fileHash": "sha256-aee19d13aa5eb81b8b63909db88ebf1fa6301ba8f01a94d962977d2804fbf790"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
     "status": 1,
-    "version": 42,
+    "version": 43,
     "name": "FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 141399,
+    "fileSize": 145165,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -215,18 +215,18 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-810d4bc2b4a096747551bcd74a67deaab81bc8081be61fd1fa4a688c986a0700"
+    "fileHash": "sha256-20190747b88ee04f7111f1c195226f73eecf9cec581f034b79d50e9532e4666a"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
     "status": 1,
-    "version": 58,
+    "version": 59,
     "name": "HDhub4u",
     "internalName": "HDhub4u",
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 157486,
+    "fileSize": 161844,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -236,19 +236,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bf2f3189d048b0d88df2acb39721afc0a3231a9e2672318fec4c60648c005fb6"
+    "fileHash": "sha256-08265ed3a2572fc018ab9d8acd8a1d1f277d7c56f55fad8efaf9da122fc33af0"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
     "status": 1,
-    "version": 19,
+    "version": 20,
     "name": "Movies4u",
     "internalName": "Movies4u",
     "authors": [
       "Phisher98"
     ],
     "description": "Movies4u",
-    "fileSize": 166169,
+    "fileSize": 170405,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -257,19 +257,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a59625ec8229b3a7daf5aeed152f931593f8a7ced5d159bafff8bfe7b6be31ed"
+    "fileHash": "sha256-d6e78f4c3a60d91ac33a946793c9292bc82774d60a558862b23b60359a1ab8f7"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
     "status": 1,
-    "version": 46,
+    "version": 47,
     "name": "UHDmoviesProvider",
     "internalName": "UHDmoviesProvider",
     "authors": [
       "Phisher98"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 128990,
+    "fileSize": 133572,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -278,6 +278,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-96798618d155b8fec9feed0ec01a6cce69bd6fbec09332244105f2c17299a415"
+    "fileHash": "sha256-76996d96a76764aaec4a6840e7f5831563ebf2bbece7c9f52da1d20cbc7fad5e"
   }
 ]
