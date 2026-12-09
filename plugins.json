@@ -163,7 +163,7 @@
       "Phisher98"
     ],
     "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 208899,
+    "fileSize": 226454,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -173,7 +173,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c7266a1a5e30b08ebe2b86a7db607a3e88a38892d5e537980e531d15aefcdacb"
+    "fileHash": "sha256-c0110b8fd1fd27b547f33d1f46491776a8631eac5341b11a2c1b6a96b418b88d"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
@@ -185,7 +185,7 @@
       "Phisher98"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 190916,
+    "fileSize": 209363,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -194,7 +194,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
     "apiVersion": 1,
-    "fileHash": "sha256-8302a0d757aeb52d4c231143ce964011efd2ede4fe5afe0214c15902f5ce7162"
+    "fileHash": "sha256-f5fb21a2d2c829b77c984e0aa46e28996317aca54151ccf6985b6ee2ad817f71"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
@@ -206,7 +206,7 @@
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 210881,
+    "fileSize": 229164,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -215,7 +215,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1eb7347748b133b1cdd705675bd819fb5eb2c22489822654e46f2cfd68d25e8f"
+    "fileHash": "sha256-4b6d511d0b74e2a7b785de140e8402cabd2697a7241ad7802094b3e272818548"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/HDhub4u.cs3",
@@ -226,7 +226,7 @@
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 228227,
+    "fileSize": 245867,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -236,7 +236,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/HDHUB.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d408a980a3955dd7c7cccef2986627c4897a5ac8eb5ade15b31c189d4cb9fbb1"
+    "fileHash": "sha256-c82ef96e008777baf3f67bfbbc771a5f023597c7f2dd66a5bfd38bb4cd160294"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
@@ -248,7 +248,7 @@
       "Phisher98"
     ],
     "description": "Movies4u",
-    "fileSize": 209197,
+    "fileSize": 226951,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -257,7 +257,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/movies4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1eb6f39a2601a1305b85317571d2562edcbd7ecab0ccf3bafa3fe0ca0d24a91c"
+    "fileHash": "sha256-0db86150025a7efc7d969d94bb6602f6fd89b335a7ce829b5498e7248328bbd9"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
@@ -269,7 +269,7 @@
       "Phisher98"
     ],
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 202604,
+    "fileSize": 220512,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -278,6 +278,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b1335ca5574fc3590ea8b636867c673b0f277dff8232cdaceb46c96516255af1"
+    "fileHash": "sha256-a803f74744476352aea3ce7c0b4118f3db0ad4430e498d1a46e09b3254dab06d"
   }
 ]
