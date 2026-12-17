@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 11 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the MovieBoxIN,
@@ -42,6 +42,12 @@ PICKS = [
     ("cnc", "VegaMoviesProvider"),
     ("cnc", "MovieLinkBDProvider"),
     ("phisher", "DudeFilms"),
+    ("phisher", "BanglaPlex"),
+    ("phisher", "Cinefreak"),
+    ("phisher", "IStreamFlare"),
+    ("phisher", "MoviesDrive"),
+    ("phisher", "MultiMoviesProvider"),
+    ("phisher", "StreamPlay"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
@@ -59,6 +65,12 @@ CUSTOM_ICONS = {
     "VegaMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
     "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
+    "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
+    "Cinefreak": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Cinefreak.png",
+    "IStreamFlare": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/IStreamFlare.png",
+    "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
+    "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
+    "StreamPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
