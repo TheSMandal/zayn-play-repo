@@ -192,27 +192,6 @@
     "fileHash": "sha256-56787d1bfc25ac7a0a30f16097515128be5ba5809c00868ac5aa5b9785525c0b"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/UHDmoviesProvider.cs3",
-    "status": 1,
-    "version": 52,
-    "name": "UHDmoviesProvider",
-    "internalName": "UHDmoviesProvider",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Indian Multi-language 4K Provider",
-    "fileSize": 229664,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/UHDmoviesProvider.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-4c058a7ffc74bf43477d7e376253f79c05843662eb516398e58d5a131761caf8"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
     "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
     "apiVersion": 1,
