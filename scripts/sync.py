@@ -30,20 +30,18 @@ SOURCES = {
 
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
-    # CNC Repo (6)
     ("cnc", "CastleTvProvider"),
     ("cnc", "CNC Verse"),
-    ("cnc", "MLSBDProvider"),
-    ("cnc", "MovieBoxProvider"),  # v55 in CNC; Phisher has a DIFFERENT v45 — do not take that one
-    ("cnc", "MovieLinkBDProvider"),
-    ("cnc", "VegaMoviesProvider"),
-    # Phisher Repo (6)
-    ("phisher", "AllMovieLandProvider"),
-    ("phisher", "DudeFilms"),
+    ("cnc", "MovieBoxProvider"),  # CNC source; Phisher has a DIFFERENT version - do not take that one
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
+    ("cnc", "MLSBDProvider"),
+    ("phisher", "AllMovieLandProvider"),
     ("phisher", "Movies4u"),
     ("phisher", "UHDmoviesProvider"),
+    ("cnc", "VegaMoviesProvider"),
+    ("cnc", "MovieLinkBDProvider"),
+    ("phisher", "DudeFilms"),
 ]
 
 
