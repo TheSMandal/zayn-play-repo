@@ -3,7 +3,9 @@
 
 Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 12 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
-and fileSize from the sources.
+and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
+this repo's icons/ folder), the pick order below, and the MovieBoxIN
+exclusion are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions — e.g.
@@ -44,6 +46,29 @@ PICKS = [
     ("phisher", "DudeFilms"),
 ]
 
+# Samim's approved high-quality provider icons, hosted in this repo under
+# icons/ (512x512 PNG). These ALWAYS win over the upstream iconUrl, so the
+# daily sync can never revert them to the low-quality source icons.
+CUSTOM_ICONS = {
+    "CastleTvProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CastleTvProvider.png",
+    "CNC Verse": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CNC-Verse.png",
+    "MovieBoxProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
+    "FourKHDHub": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FourKHDHub.png",
+    "HDhub4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HDhub4u.png",
+    "MLSBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
+    "AllMovieLandProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
+    "Movies4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
+    "UHDmoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/UHDmoviesProvider.png",
+    "VegaMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
+    "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
+    "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
+}
+
+# Never include these, even if a source repo lists them or PICKS is edited:
+# MovieBoxIN is a duplicate variant Samim explicitly excluded (only the CNC
+# MovieBoxProvider above is his pick).
+EXCLUDED = {"MovieBoxIN"}
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "zayn-play-repo-sync/1.0"})
@@ -70,11 +95,17 @@ def main():
     selected = []
     missing = []
     for source, name in PICKS:
+        if name in EXCLUDED:
+            print(f"ERROR: excluded plugin in PICKS: {name}", file=sys.stderr)
+            sys.exit(1)
         entry = by_source[source].get(name)
         if entry is None:
             missing.append(f"{source}:{name}")
             continue
         entry = dict(entry)
+        # Approved custom icon always overrides the upstream iconUrl.
+        if name in CUSTOM_ICONS:
+            entry["iconUrl"] = CUSTOM_ICONS[name]
         entry["_source"] = source  # provenance marker, stripped before write
         selected.append(entry)
 
@@ -88,6 +119,9 @@ def main():
 
     for p in selected:
         p.pop("_source", None)
+        if p.get("internalName") in EXCLUDED:
+            print(f"ERROR: excluded plugin selected: {p['internalName']}", file=sys.stderr)
+            sys.exit(1)
 
     with open("plugins.json", "w", encoding="utf-8") as f:
         json.dump(selected, f, ensure_ascii=False, indent=2)
