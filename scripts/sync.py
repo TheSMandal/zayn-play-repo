@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 18 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the MovieBoxIN and
-UHDmoviesProvider exclusions are preserved on every sync.
+UHDmoviesProvider and IStreamFlare exclusions are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
@@ -35,7 +35,6 @@ PICKS = [
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
     ("phisher", "MovieBoxProvider"),  # Phisher source (Samim switched from CNC)
-    ("phisher", "IStreamFlare"),
     ("phisher", "StreamPlay"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
@@ -69,7 +68,6 @@ CUSTOM_ICONS = {
     "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "Cinefreak": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Cinefreak.png",
-    "IStreamFlare": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/IStreamFlare.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
     "StreamPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
@@ -79,7 +77,8 @@ CUSTOM_ICONS = {
 # MovieBoxIN is a duplicate variant Samim explicitly excluded (his pick is
 # the Phisher MovieBoxProvider above). UHDmoviesProvider was explicitly
 # removed by Samim and must never be re-added by the daily auto-sync.
-EXCLUDED = {"MovieBoxIN", "UHDmoviesProvider"}
+# IStreamFlare was likewise explicitly removed by Samim.
+EXCLUDED = {"MovieBoxIN", "UHDmoviesProvider", "IStreamFlare"}
 
 
 def fetch(url):
