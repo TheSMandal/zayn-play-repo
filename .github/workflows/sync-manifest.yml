@@ -2,7 +2,7 @@ name: Sync curated manifest
 
 # Keeps Samim's manifest up to date with the two source repos.
 # Every day (and on demand) it re-reads the CNC + Phisher plugin lists and
-# rebuilds plugins.json with the LATEST version/URL/hash of ONLY his 13 picks.
+# rebuilds plugins.json with the LATEST version/URL/hash of ONLY his 12 picks.
 # If nothing changed, no commit is made. The app then offers the update
 # automatically, like any normal repo update.
 on:
