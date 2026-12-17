@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 12 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 13 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the MovieBoxIN
@@ -33,6 +33,7 @@ SOURCES = {
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
     ("cnc", "CastleTvProvider"),
+    ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
     ("cnc", "MovieBoxProvider"),  # CNC source; Phisher has a DIFFERENT version - do not take that one
     ("phisher", "FourKHDHub"),
@@ -51,6 +52,7 @@ PICKS = [
 # daily sync can never revert them to the low-quality source icons.
 CUSTOM_ICONS = {
     "CastleTvProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CastleTvProvider.png",
+    "SonyLIVProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/SonyLIVProvider.png",
     "CNC Verse": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CNC-Verse.png",
     "MovieBoxProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
     "FourKHDHub": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FourKHDHub.png",
