@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 18 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
-this repo's icons/ folder), the pick order below, and the MovieBoxIN,
-MovieBoxProvider and UHDmoviesProvider exclusions are preserved on every sync.
+this repo's icons/ folder), the pick order below, and the MovieBoxIN and
+UHDmoviesProvider exclusions are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
@@ -34,6 +34,7 @@ PICKS = [
     ("cnc", "CastleTvProvider"),
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
+    ("phisher", "MovieBoxProvider"),  # Phisher source (Samim switched from CNC)
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
     ("cnc", "MLSBDProvider"),
@@ -57,6 +58,7 @@ CUSTOM_ICONS = {
     "CastleTvProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CastleTvProvider.png",
     "SonyLIVProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/SonyLIVProvider.png",
     "CNC Verse": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CNC-Verse.png",
+    "MovieBoxProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
     "FourKHDHub": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FourKHDHub.png",
     "HDhub4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HDhub4u.png",
     "MLSBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
@@ -74,10 +76,10 @@ CUSTOM_ICONS = {
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
-# MovieBoxIN is a duplicate variant Samim explicitly excluded.
-# MovieBoxProvider and UHDmoviesProvider were explicitly removed by Samim
-# and must never be re-added by the daily auto-sync.
-EXCLUDED = {"MovieBoxIN", "MovieBoxProvider", "UHDmoviesProvider"}
+# MovieBoxIN is a duplicate variant Samim explicitly excluded (his pick is
+# the Phisher MovieBoxProvider above). UHDmoviesProvider was explicitly
+# removed by Samim and must never be re-added by the daily auto-sync.
+EXCLUDED = {"MovieBoxIN", "UHDmoviesProvider"}
 
 
 def fetch(url):
