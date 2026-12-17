@@ -42,29 +42,6 @@
     "name": "CNC Verse"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/MLSBD-Logo.png",
-    "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 118796,
-    "status": 1,
-    "language": "bn",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AnimeMovie",
-      "AsianDrama"
-    ],
-    "version": 37,
-    "internalName": "MLSBDProvider",
-    "description": "The largest movie link store in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3",
-    "name": "MLSBDProvider"
-  },
-  {
     "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
     "fileHash": "sha256-9f43d159fa470ec85664827dfce4d0cacab4abd1b92027b3bb6d7f16b653e662",
     "apiVersion": 1,
@@ -84,96 +61,6 @@
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProvider.cs3",
     "name": "MovieBoxProvider"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/movielinkbd.webp",
-    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 64686,
-    "status": 1,
-    "language": "bn",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AnimeMovie",
-      "AsianDrama"
-    ],
-    "version": 29,
-    "internalName": "MovieLinkBDProvider",
-    "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
-    "name": "MovieLinkBDProvider"
-  },
-  {
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
-    "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 63242,
-    "status": 1,
-    "language": "hi",
-    "authors": [
-      "megix",
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "version": 3,
-    "internalName": "VegaMoviesProvider",
-    "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
-    "name": "VegaMoviesProvider"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
-    "status": 1,
-    "version": 28,
-    "name": "AllMovieLandProvider",
-    "internalName": "AllMovieLandProvider",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 235467,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Cartoon"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-f678e512228b1ad350b88b55d16f686c2622193475d313f75229bc53ed2df26e"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
-    "status": 1,
-    "version": 20,
-    "name": "DudeFilms",
-    "internalName": "DudeFilms",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 217840,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-76f733f9cecfc23a0e969144f9b40ff5c1b8c4fea75a3d19c7d0c7c6fb931e0b"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/FourKHDHub.cs3",
@@ -218,6 +105,51 @@
     "fileHash": "sha256-65f48e00f97218df3bcf73d992aa206f3744284470069d3d6f1b85da936b6f50"
   },
   {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/MLSBD-Logo.png",
+    "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 118796,
+    "status": 1,
+    "language": "bn",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AnimeMovie",
+      "AsianDrama"
+    ],
+    "version": 37,
+    "internalName": "MLSBDProvider",
+    "description": "The largest movie link store in Bangladesh",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MLSBDProvider.cs3",
+    "name": "MLSBDProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/AllMovieLandProvider.cs3",
+    "status": 1,
+    "version": 28,
+    "name": "AllMovieLandProvider",
+    "internalName": "AllMovieLandProvider",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
+    "fileSize": 235467,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/AllMovieLandProvider/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f678e512228b1ad350b88b55d16f686c2622193475d313f75229bc53ed2df26e"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Movies4u.cs3",
     "status": 1,
     "version": 26,
@@ -258,5 +190,73 @@
     "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/UHDmoviesProvider/icon.png",
     "apiVersion": 1,
     "fileHash": "sha256-4c058a7ffc74bf43477d7e376253f79c05843662eb516398e58d5a131761caf8"
+  },
+  {
+    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/VegaMovies/icon.jpg",
+    "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 63242,
+    "status": 1,
+    "language": "hi",
+    "authors": [
+      "megix",
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 3,
+    "internalName": "VegaMoviesProvider",
+    "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/VegaMoviesProvider.cs3",
+    "name": "VegaMoviesProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/movielinkbd.webp",
+    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 64686,
+    "status": 1,
+    "language": "bn",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AnimeMovie",
+      "AsianDrama"
+    ],
+    "version": 29,
+    "internalName": "MovieLinkBDProvider",
+    "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieLinkBDProvider.cs3",
+    "name": "MovieLinkBDProvider"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/DudeFilms.cs3",
+    "status": 1,
+    "version": 20,
+    "name": "DudeFilms",
+    "internalName": "DudeFilms",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Watch Movies & TvSeries (Multi-Lang)",
+    "fileSize": 217840,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/dudefilms.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-76f733f9cecfc23a0e969144f9b40ff5c1b8c4fea75a3d19c7d0c7c6fb931e0b"
   }
 ]
