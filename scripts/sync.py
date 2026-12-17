@@ -35,6 +35,8 @@ PICKS = [
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
     ("phisher", "MovieBoxProvider"),  # Phisher source (Samim switched from CNC)
+    ("phisher", "IStreamFlare"),
+    ("phisher", "StreamPlay"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
     ("cnc", "MLSBDProvider"),
@@ -45,10 +47,8 @@ PICKS = [
     ("phisher", "DudeFilms"),
     ("phisher", "BanglaPlex"),
     ("phisher", "Cinefreak"),
-    ("phisher", "IStreamFlare"),
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
-    ("phisher", "StreamPlay"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
