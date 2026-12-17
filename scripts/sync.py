@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 13 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 12 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
-this repo's icons/ folder), the pick order below, and the MovieBoxIN
-exclusion are preserved on every sync.
+this repo's icons/ folder), the pick order below, and the MovieBoxIN and
+UHDmoviesProvider exclusions are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions — e.g.
@@ -41,7 +41,6 @@ PICKS = [
     ("cnc", "MLSBDProvider"),
     ("phisher", "AllMovieLandProvider"),
     ("phisher", "Movies4u"),
-    ("phisher", "UHDmoviesProvider"),
     ("cnc", "VegaMoviesProvider"),
     ("cnc", "MovieLinkBDProvider"),
     ("phisher", "DudeFilms"),
@@ -60,7 +59,6 @@ CUSTOM_ICONS = {
     "MLSBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
     "AllMovieLandProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
     "Movies4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
-    "UHDmoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/UHDmoviesProvider.png",
     "VegaMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
     "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
@@ -68,8 +66,9 @@ CUSTOM_ICONS = {
 
 # Never include these, even if a source repo lists them or PICKS is edited:
 # MovieBoxIN is a duplicate variant Samim explicitly excluded (only the CNC
-# MovieBoxProvider above is his pick).
-EXCLUDED = {"MovieBoxIN"}
+# MovieBoxProvider above is his pick). UHDmoviesProvider was explicitly
+# removed by Samim and must never be re-added by the daily auto-sync.
+EXCLUDED = {"MovieBoxIN", "UHDmoviesProvider"}
 
 
 def fetch(url):
