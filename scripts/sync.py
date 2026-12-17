@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 13 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 12 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources.
 
@@ -30,12 +30,11 @@ SOURCES = {
 
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
-    # CNC Repo (7)
+    # CNC Repo (6)
     ("cnc", "CastleTvProvider"),
     ("cnc", "CNC Verse"),
     ("cnc", "MLSBDProvider"),
     ("cnc", "MovieBoxProvider"),  # v55 in CNC; Phisher has a DIFFERENT v45 — do not take that one
-    ("cnc", "MovieBoxProviderIN"),
     ("cnc", "MovieLinkBDProvider"),
     ("cnc", "VegaMoviesProvider"),
     # Phisher Repo (6)
