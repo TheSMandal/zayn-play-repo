@@ -110,6 +110,28 @@
     "fileHash": "sha256-7f08110414ad65c4ed33a937b1e64e5ad39876167e3a309d84f5c52b58687edc"
   },
   {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/AllMovieLandProvider.cs3",
+    "status": 1,
+    "version": 29,
+    "name": "AllMovieLandProvider",
+    "internalName": "AllMovieLandProvider",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
+    "fileSize": 235486,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Cartoon"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c82810ec81a8adfaf7aa437bf524c9808dee08f422777a3f756d891f4231b140"
+  },
+  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/FourKHDHub.cs3",
     "status": 1,
     "version": 49,
@@ -152,6 +174,27 @@
     "fileHash": "sha256-65f48e00f97218df3bcf73d992aa206f3744284470069d3d6f1b85da936b6f50"
   },
   {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/Movies4u.cs3",
+    "status": 1,
+    "version": 26,
+    "name": "Movies4u",
+    "internalName": "Movies4u",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Movies4u",
+    "fileSize": 236394,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-56787d1bfc25ac7a0a30f16097515128be5ba5809c00868ac5aa5b9785525c0b"
+  },
+  {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
     "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4",
     "apiVersion": 1,
@@ -175,47 +218,25 @@
     "name": "MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/AllMovieLandProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/BanglaPlex.cs3",
     "status": 1,
-    "version": 29,
-    "name": "AllMovieLandProvider",
-    "internalName": "AllMovieLandProvider",
+    "version": 12,
+    "name": "BanglaPlex",
+    "internalName": "BanglaPlex",
     "authors": [
       "Phisher98"
     ],
-    "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 235486,
+    "description": "BanglaPlex",
+    "fileSize": 205292,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Cartoon"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c82810ec81a8adfaf7aa437bf524c9808dee08f422777a3f756d891f4231b140"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/Movies4u.cs3",
-    "status": 1,
-    "version": 26,
-    "name": "Movies4u",
-    "internalName": "Movies4u",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Movies4u",
-    "fileSize": 236394,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
+    "language": "bn",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "apiVersion": 1,
-    "fileHash": "sha256-56787d1bfc25ac7a0a30f16097515128be5ba5809c00868ac5aa5b9785525c0b"
+    "fileHash": "sha256-eef57472782e43fda3f42ca06d63d4f47d0bc8d26010b767c01373d907b01ce5"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
@@ -284,27 +305,6 @@
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
     "apiVersion": 1,
     "fileHash": "sha256-76f733f9cecfc23a0e969144f9b40ff5c1b8c4fea75a3d19c7d0c7c6fb931e0b"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/BanglaPlex.cs3",
-    "status": 1,
-    "version": 12,
-    "name": "BanglaPlex",
-    "internalName": "BanglaPlex",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "BanglaPlex",
-    "fileSize": 205292,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "bn",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-eef57472782e43fda3f42ca06d63d4f47d0bc8d26010b767c01373d907b01ce5"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/MoviesDrive.cs3",
