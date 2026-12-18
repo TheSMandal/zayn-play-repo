@@ -1,4 +1,4 @@
-# Zayn Play Repo
+# ZAYNPLAY PREMIUM
 
 <img src="icons/samim.jpg" alt="Samim Mandal" width="96" height="96">
 
