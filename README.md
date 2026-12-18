@@ -1,5 +1,9 @@
 # Zayn Play Repo
 
+<img src="icons/samim.jpg" alt="Samim Mandal" width="96" height="96">
+
+**Samim Mandal**
+
 Samim's own curated CloudStream repo — only the providers he picked.
 
 ## What's inside
