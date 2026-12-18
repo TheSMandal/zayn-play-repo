@@ -21,12 +21,24 @@ Sources:
 """
 
 import json
+import os
+import re
 import sys
 import urllib.request
 
+# (owner/repo, branch) per source. The branch HEAD commit is resolved
+# FIRST and both the upstream plugins.json and every plugin .cs3 URL are
+# pinned to that exact commit. Branch-name URLs are cacheable by the
+# jsDelivr GitHub proxy (cdn.jsdelivr.net/gh/<owner>/<repo>@builds/...)
+# for hours after an upstream rebuild, so the app could download the
+# PREVIOUS .cs3 while the manifest already carried the new size/hash --
+# a deterministic hash_mismatch / provider_not_found (StreamPlay,
+# 2026-12-18). A commit-pinned URL is immutable, so proxy caches can
+# never serve a stale file for it, and manifest + files always come
+# from the same upstream commit.
 SOURCES = {
-    "cnc": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json",
-    "phisher": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json",
+    "cnc": ("NivinCNC/CNCVerse-Cloud-Stream-Extension", "builds"),
+    "phisher": ("phisher98/cloudstream-extensions-phisher", "builds"),
 }
 
 # Samim's picks, in manifest order: (source, internalName).
@@ -87,6 +99,44 @@ def fetch(url):
         return json.load(r)
 
 
+def resolve_head(repo, branch):
+    """HEAD commit SHA of repo@branch, or None if the API is unreachable.
+
+    Uses GH_TOKEN/GITHUB_TOKEN when present (the sync workflow passes
+    the Actions token) so the daily run is not rate-limited.
+    """
+    url = f"https://api.github.com/repos/{repo}/branches/{branch}"
+    headers = {
+        "User-Agent": "zayn-play-repo-sync/1.0",
+        "Accept": "application/vnd.github+json",
+    }
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)["commit"]["sha"]
+    except Exception as e:  # network / rate limit: fall back to branch URLs
+        print(f"WARNING: could not resolve {repo}@{branch} HEAD ({e}); "
+              "falling back to branch URLs for this source", file=sys.stderr)
+        return None
+
+
+def pin_url(url, repo, branch, sha):
+    """Rewrite a raw branch URL for repo to the pinned commit URL."""
+    if not sha or not url:
+        return url
+    pattern = re.compile(
+        r"^(https://raw\.githubusercontent\.com/"
+        + re.escape(repo)
+        + r")/(?:refs/heads/)?"
+        + re.escape(branch)
+        + r"/"
+    )
+    return pattern.sub(r"\1/" + sha + "/", url, count=1)
+
+
 def main():
     old = {}
     try:
@@ -98,8 +148,12 @@ def main():
         pass
 
     by_source = {}
-    for key, url in SOURCES.items():
-        data = fetch(url)
+    pins = {}
+    for key, (repo, branch) in SOURCES.items():
+        sha = resolve_head(repo, branch)
+        pins[key] = (repo, branch, sha)
+        ref = sha or branch
+        data = fetch(f"https://raw.githubusercontent.com/{repo}/{ref}/plugins.json")
         plugs = data if isinstance(data, list) else data.get("plugins", [])
         by_source[key] = {p.get("internalName"): p for p in plugs}
 
@@ -114,6 +168,10 @@ def main():
             missing.append(f"{source}:{name}")
             continue
         entry = dict(entry)
+        # Pin the .cs3 URL to the same upstream commit the manifest was
+        # read from (see SOURCES note: jsDelivr branch-cache staleness).
+        repo, branch, sha = pins[source]
+        entry["url"] = pin_url(entry.get("url"), repo, branch, sha)
         # Approved custom icon always overrides the upstream iconUrl.
         if name in CUSTOM_ICONS:
             entry["iconUrl"] = CUSTOM_ICONS[name]
