@@ -307,28 +307,6 @@
     "fileHash": "sha256-eef57472782e43fda3f42ca06d63d4f47d0bc8d26010b767c01373d907b01ce5"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/Cinefreak.cs3",
-    "status": 1,
-    "version": 42,
-    "name": "Cinefreak",
-    "internalName": "Cinefreak",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Bangla/Hindi Movies/Series",
-    "fileSize": 405438,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "bn",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Cinefreak.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d867a0125cc4716afe22b7449f4a6484a91f5bd7a99681b6b762bd59c36e19f4"
-  },
-  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/95272f7e97545ee9a32d52617ae329916dea0516/MoviesDrive.cs3",
     "status": 1,
     "version": 39,
