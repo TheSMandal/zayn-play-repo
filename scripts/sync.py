@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 16 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the MovieBoxProvider and
-UHDmoviesProvider and IStreamFlare exclusions are preserved on every sync.
+UHDmoviesProvider and IStreamFlare and Cinefreak exclusions are preserved on
+every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
@@ -57,7 +58,6 @@ PICKS = [
     ("cnc", "MovieLinkBDProvider"),
     ("phisher", "DudeFilms"),
     ("phisher", "BanglaPlex"),
-    ("phisher", "Cinefreak"),
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
 ]
@@ -79,7 +79,6 @@ CUSTOM_ICONS = {
     "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
-    "Cinefreak": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Cinefreak.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
     "StreamPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
@@ -90,7 +89,8 @@ CUSTOM_ICONS = {
 # his pick is the CNC MovieBoxProviderIN above. UHDmoviesProvider was
 # explicitly removed by Samim and must never be re-added by the daily
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
-EXCLUDED = {"MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare"}
+# Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
+EXCLUDED = {"MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak"}
 
 
 def fetch(url):
