@@ -45,9 +45,9 @@ SOURCES = {
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
     ("cnc", "CastleTvProvider"),
+    ("cnc", "MovieBoxProviderIN"),  # CNC original repo (Samim switched from Phisher MovieBox)
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
-    ("cnc", "MovieBoxProviderIN"),  # CNC original repo (Samim switched from Phisher MovieBox)
     ("phisher", "StreamPlay"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
