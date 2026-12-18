@@ -63,25 +63,25 @@
     "name": "CNC Verse"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
+    "fileHash": "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 93561,
     "status": 1,
-    "version": 49,
-    "name": "MovieBoxProvider",
-    "internalName": "MovieBoxProvider",
+    "language": "ta",
     "authors": [
-      "NivinCNC,Phisher98"
+      "NivinCNC"
     ],
-    "description": "Multi Language Movies and Series Provider",
-    "fileSize": 381756,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-1e84c959e1d4b75fec529fd3fcaac0099a267f727b431644e08e174b42f273a1"
+    "version": 58,
+    "internalName": "MovieBoxProviderIN",
+    "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/MovieBoxProviderIN.cs3",
+    "name": "MovieBoxProviderIN"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
