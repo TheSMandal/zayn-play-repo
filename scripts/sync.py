@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 16 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 14 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the MovieBoxProvider and
-UHDmoviesProvider and IStreamFlare and Cinefreak exclusions are preserved on
+UHDmoviesProvider, IStreamFlare, Cinefreak, VegaMoviesProvider and
+MovieLinkBDProvider exclusions are preserved on
 every sync.
 
 Each pick is (source, internalName): the source matters because the same
@@ -55,8 +56,6 @@ PICKS = [
     ("phisher", "Movies4u"),
     ("cnc", "MLSBDProvider"),
     ("phisher", "BanglaPlex"),
-    ("cnc", "VegaMoviesProvider"),
-    ("cnc", "MovieLinkBDProvider"),
     ("phisher", "DudeFilms"),
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
@@ -75,8 +74,6 @@ CUSTOM_ICONS = {
     "MLSBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
     "AllMovieLandProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
     "Movies4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
-    "VegaMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
-    "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "DudeFilms": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
@@ -90,7 +87,10 @@ CUSTOM_ICONS = {
 # explicitly removed by Samim and must never be re-added by the daily
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
-EXCLUDED = {"MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak"}
+# VegaMoviesProvider (VegaMovies + Rogmovies) and MovieLinkBDProvider were
+# permanently removed by Samim on 2026-12-20 and must never be re-added.
+EXCLUDED = {"MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
+            "VegaMoviesProvider", "MovieLinkBDProvider"}
 
 
 def fetch(url):
