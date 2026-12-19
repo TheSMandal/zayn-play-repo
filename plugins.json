@@ -239,53 +239,6 @@
     "fileHash": "sha256-eef57472782e43fda3f42ca06d63d4f47d0bc8d26010b767c01373d907b01ce5"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMoviesProvider.png",
-    "fileHash": "sha256-9c948bed9c142bdcd2f14bf5586c17159e92179738590bbaa2490bd13dcfa43b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 63242,
-    "status": 1,
-    "language": "hi",
-    "authors": [
-      "megix",
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "version": 3,
-    "internalName": "VegaMoviesProvider",
-    "description": "VegaMovies and Rogmovies: Bollywood, Hollywood, dubbed movies, series, anime and K-dramas",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/VegaMoviesProvider.cs3",
-    "name": "VegaMoviesProvider"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
-    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 64686,
-    "status": 1,
-    "language": "bn",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "AnimeMovie",
-      "AsianDrama"
-    ],
-    "version": 29,
-    "internalName": "MovieLinkBDProvider",
-    "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/MovieLinkBDProvider.cs3",
-    "name": "MovieLinkBDProvider"
-  },
-  {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/287f0e16b6a78baf09d665b9193a80214aaf1780/DudeFilms.cs3",
     "status": 1,
     "version": 20,
