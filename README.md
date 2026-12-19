@@ -8,14 +8,13 @@ Samim's own curated CloudStream repo — only the providers he picked.
 
 ## What's inside
 
-14 plugins from 2 source repos:
+13 plugins from 2 source repos:
 
 **CNC Repo (5):** CastleTvProvider, SonyLIVProvider, CNC Verse (Netflix, Prime Video, Hotstar,
 Disney, Marvel, Star Wars, Pixar), MovieBoxProviderIN, MLSBDProvider.
 
 **Phisher Repo (9):** AllMovieLandProvider, BanglaPlex, DudeFilms,
 FourKHDHub (4K HDHUB), HDhub4u, Movies4u,
-MoviesDrive, MultiMoviesProvider, StreamPlay.
 
 ## Add it to the app
 
