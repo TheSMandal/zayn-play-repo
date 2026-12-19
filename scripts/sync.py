@@ -34,7 +34,6 @@ import urllib.request
 # jsDelivr GitHub proxy (cdn.jsdelivr.net/gh/<owner>/<repo>@builds/...)
 # for hours after an upstream rebuild, so the app could download the
 # PREVIOUS .cs3 while the manifest already carried the new size/hash --
-# a deterministic hash_mismatch / provider_not_found (StreamPlay,
 # 2026-12-18). A commit-pinned URL is immutable, so proxy caches can
 # never serve a stale file for it, and manifest + files always come
 # from the same upstream commit.
@@ -49,7 +48,6 @@ PICKS = [
     ("cnc", "MovieBoxProviderIN"),  # CNC original repo (Samim switched from Phisher MovieBox)
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
-    ("phisher", "StreamPlay"),
     ("phisher", "AllMovieLandProvider"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
@@ -78,7 +76,6 @@ CUSTOM_ICONS = {
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
-    "StreamPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
@@ -89,7 +86,8 @@ CUSTOM_ICONS = {
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
 # VegaMoviesProvider (VegaMovies + Rogmovies) and MovieLinkBDProvider were
 # permanently removed by Samim on 2026-12-20 and must never be re-added.
-EXCLUDED = {"MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
+EXCLUDED = {
+    "StreamPlay","MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
             "VegaMoviesProvider", "MovieLinkBDProvider"}
 
 
