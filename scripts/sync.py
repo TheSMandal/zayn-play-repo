@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Sync Samim's curated plugin list from the two source repos.
+"""Sync Samim's curated plugin list from the three source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 15 chosen
+Reads the CNC, Phisher and Redowan plugins.json files, picks ONLY Samim's 22 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
-this repo's icons/ folder), the pick order below, and the StreamPlay,
-UHDmoviesProvider, IStreamFlare, Cinefreak, VegaMoviesProvider and
-MovieLinkBDProvider exclusions are preserved on every sync.
+this repo's icons/ folder), the pick order below, and the
+UHDmoviesProvider, IStreamFlare, Cinefreak, VegaMoviesProvider,
+CineDozeProvider and Rtally exclusions are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
@@ -19,6 +19,7 @@ and no commit is made.
 Sources:
   CNC:     https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json
   Phisher: https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json
+  Redowan: https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json
 """
 
 import hashlib
@@ -40,6 +41,7 @@ import urllib.request
 SOURCES = {
     "cnc": ("NivinCNC/CNCVerse-Cloud-Stream-Extension", "builds"),
     "phisher": ("phisher98/cloudstream-extensions-phisher", "builds"),
+    "redowan": ("redowan99/Redowan-CloudStream", "builds"),
 }
 
 # Samim's picks, in manifest order: (source, internalName).
@@ -59,6 +61,13 @@ PICKS = [
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
     ("phisher", "DudeFilms"),
+    ("phisher", "AniVortex"),
+    ("phisher", "MovieNestBD"),
+    ("phisher", "StreamPlay"),
+    ("phisher", "ZDKSerials"),
+    ("cnc", "MovieLinkBDProvider"),
+    ("redowan", "9kMovies"),
+    ("redowan", "CineDoze"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
@@ -78,6 +87,9 @@ CUSTOM_ICONS = {
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
+    "StreamPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
+    "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
+    "MovieNestBD": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieNestBD.png",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
@@ -85,13 +97,13 @@ CUSTOM_ICONS = {
 # explicitly removed by Samim and must never be re-added by the daily
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
-# VegaMoviesProvider (VegaMovies + Rogmovies), MovieLinkBDProvider,
-# CineDozeProvider and Rtally were permanently removed by Samim on
-# 2026-12-20 and must never be re-added.
+# VegaMoviesProvider (VegaMovies + Rogmovies), CineDozeProvider and
+# Rtally were permanently removed by Samim and must never be re-added.
+# StreamPlay and MovieLinkBDProvider were explicitly restored by Samim
+# on 2026-12-21 and are picks above.
 EXCLUDED = {
-    "StreamPlay", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
-    "VegaMoviesProvider", "MovieLinkBDProvider",
-    "CineDozeProvider", "Rtally"}
+    "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
+    "VegaMoviesProvider", "CineDozeProvider", "Rtally"}
 
 
 def fetch(url):
