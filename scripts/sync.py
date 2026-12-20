@@ -21,6 +21,7 @@ Sources:
   Phisher: https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json
 """
 
+import hashlib
 import json
 import os
 import re
@@ -137,6 +138,28 @@ def pin_url(url, repo, branch, sha):
     return pattern.sub(r"\1/" + sha + "/", url, count=1)
 
 
+def update_manifest_plugin_lists(plugins_bytes):
+    """Point both manifests at a content-addressed raw plugins.json URL.
+
+    Branch mirrors (jsDelivr @main) can keep serving the previous
+    plugins.json for hours after a provider is removed, and purge can
+    be throttled. The ?v=<content hash> query makes every changed list
+    a brand-new URL on raw GitHub, so no cache anywhere can answer a
+    manifest-following app with the old list. Unchanged content keeps
+    the same URL, so repeat syncs stay byte-identical.
+    """
+    digest = hashlib.sha256(plugins_bytes).hexdigest()[:12]
+    url = ("https://raw.githubusercontent.com/TheSMandal/zayn-play-repo"
+           f"/main/plugins.json?v={digest}")
+    for name in ("repo.json", "zaynplay.json"):
+        with open(name, encoding="utf-8") as f:
+            manifest = json.load(f)
+        manifest["pluginLists"] = [url]
+        with open(name, "w", encoding="utf-8") as f:
+            f.write(json.dumps(manifest, ensure_ascii=False,
+                               separators=(",", ":")))
+
+
 def main():
     old = {}
     try:
@@ -192,9 +215,11 @@ def main():
             print(f"ERROR: excluded plugin selected: {p['internalName']}", file=sys.stderr)
             sys.exit(1)
 
-    with open("plugins.json", "w", encoding="utf-8") as f:
-        json.dump(selected, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    plugins_bytes = (json.dumps(selected, ensure_ascii=False, indent=2)
+                     + "\n").encode("utf-8")
+    with open("plugins.json", "wb") as f:
+        f.write(plugins_bytes)
+    update_manifest_plugin_lists(plugins_bytes)
 
     for (source, name), p in zip(PICKS, selected):
         ver = p.get("version")
