@@ -522,5 +522,49 @@
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Play4u.png",
     "apiVersion": 1,
     "fileHash": "sha256-c0215d46d978f75fd1dcfb8c383524ae7ad4b534456b55005ba10ad85f6449d1"
+  },
+  {
+    "version": 10,
+    "internalName": "HindiDrama",
+    "name": "HindiDrama",
+    "pluginClassName": "com.allforu.HindiDramaPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/HindiDrama-v10.cs3",
+    "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed poster URLs and server-source regex)",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
+    "fileHash": "sha256-c67c761729736c75807348d63fb2f0f80b6dd2cebfad6ce9562c4e3159b3e6a4",
+    "fileSize": 50030
+  },
+  {
+    "version": 8,
+    "internalName": "MicroTV",
+    "name": "MicroTV",
+    "pluginClassName": "com.allforu.MicroTvPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "hi",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/MicroTV-v8.cs3",
+    "description": "MicroTV - Short dramas, vertical reels & full episodes (Hindi/Bangla)",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
+    "fileHash": "sha256-32401c3ef6edd1e509fa11b9daab60b721d0fe10a991a3597c9671d61210e039",
+    "fileSize": 43772
   }
 ]
