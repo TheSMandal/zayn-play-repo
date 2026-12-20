@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 14 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
-this repo's icons/ folder), the pick order below, and the MovieBoxProvider and
+this repo's icons/ folder), the pick order below, and the StreamPlay,
 UHDmoviesProvider, IStreamFlare, Cinefreak, VegaMoviesProvider and
-MovieLinkBDProvider exclusions are preserved on
-every sync.
+MovieLinkBDProvider exclusions are preserved on every sync.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
@@ -45,18 +44,22 @@ SOURCES = {
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
     ("cnc", "CastleTvProvider"),
-    ("cnc", "MovieBoxProviderIN"),  # CNC original repo (Samim switched from Phisher MovieBox)
+    ("cnc", "MovieBoxProviderIN"),
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
+    ("cnc", "MovieBoxProvider"),
     ("phisher", "AllMovieLandProvider"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
     ("phisher", "Movies4u"),
+    ("phisher", "Hdmovie2"),
+    ("cnc", "CineDozeProvider"),
     ("cnc", "MLSBDProvider"),
     ("phisher", "BanglaPlex"),
-    ("phisher", "DudeFilms"),
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
+    ("cnc", "Rtally"),
+    ("phisher", "DudeFilms"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
@@ -79,16 +82,15 @@ CUSTOM_ICONS = {
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
-# MovieBoxProvider (both CNC and Phisher variants) was removed by Samim —
-# his pick is the CNC MovieBoxProviderIN above. UHDmoviesProvider was
+# UHDmoviesProvider was
 # explicitly removed by Samim and must never be re-added by the daily
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
 # VegaMoviesProvider (VegaMovies + Rogmovies) and MovieLinkBDProvider were
 # permanently removed by Samim on 2026-12-20 and must never be re-added.
 EXCLUDED = {
-    "StreamPlay","MovieBoxProvider", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
-            "VegaMoviesProvider", "MovieLinkBDProvider"}
+    "StreamPlay", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
+    "VegaMoviesProvider", "MovieLinkBDProvider"}
 
 
 def fetch(url):
