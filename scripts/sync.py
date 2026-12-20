@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Sync Samim's curated plugin list from the five source repos.
+"""Sync Samim's curated plugin list from the six source repos.
 
-Reads the CNC, Phisher, Redowan, Raghav and AllForU plugins.json files, picks ONLY Samim's 26 chosen
+Reads the CNC, Phisher, Redowan, Raghav, AllForU and Desi plugins.json files,
+picks ONLY Samim's 35 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the
@@ -22,6 +23,7 @@ Sources:
   Redowan: https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json
   Raghav:  https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json
   AllForU: https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/plugins.json
+  Desi:    https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json
 """
 
 import hashlib
@@ -46,6 +48,7 @@ SOURCES = {
     "redowan": ("redowan99/Redowan-CloudStream", "builds"),
     "raghav": ("KSHITIJ8473/raghav", "builds"),
     "allforu": ("RVRBEAST76/allforu-repo", "builds"),
+    "desi": ("Faisal0786/Desi", "builds"),
 }
 
 # Samim's picks, in manifest order: (source, internalName).
@@ -55,6 +58,10 @@ PICKS = [
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
     ("cnc", "MovieBoxProvider"),
+    ("allforu", "MicroTV"),
+    ("allforu", "HindiDrama"),
+    ("phisher", "ZDKSerials"),
+    ("desi", "WatchDrama"),
     ("phisher", "AllMovieLandProvider"),
     ("phisher", "FourKHDHub"),
     ("phisher", "HDhub4u"),
@@ -68,14 +75,19 @@ PICKS = [
     ("phisher", "AniVortex"),
     ("phisher", "MovieNestBD"),
     ("phisher", "StreamPlay"),
-    ("phisher", "ZDKSerials"),
     ("cnc", "MovieLinkBDProvider"),
     ("redowan", "9kMovies"),
     ("redowan", "CineDoze"),
     ("raghav", "JustPlay"),
     ("raghav", "Play4u"),
-    ("allforu", "HindiDrama"),
-    ("allforu", "MicroTV"),
+    ("desi", "DesireMovies"),
+    ("desi", "FilmFly"),
+    ("desi", "India4Movies"),
+    ("desi", "Joya9"),
+    ("desi", "MoviesDrive"),
+    ("desi", "StreamHubOne"),
+    ("desi", "The Movie Flix"),
+    ("desi", "vegamovies"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
@@ -102,6 +114,37 @@ CUSTOM_ICONS = {
     "Play4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Play4u.png",
     "HindiDrama": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
     "MicroTV": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
+    "MovieBoxProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
+    "ZDKSerials": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/ZDKSerials.png",
+    "Hdmovie2": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Hdmovie2.png",
+    "AniVortex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AniVortex.png",
+    "9kMovies": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/9kMovies.png",
+    "CineDoze": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CineDoze.png",
+    "DesireMovies": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DesireMovies.png",
+    "FilmFly": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FilmyFly.png",
+    "India4Movies": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/India4Movies.png",
+    "Joya9": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Joya9Tv.png",
+    "MoviesDrive Hindi": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDriveHindi.png",
+    "StreamHubOne": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamHubOne.png",
+    "The Movie Flix": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/TheMoviesFlix.png",
+    "vegamovies": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMovies.png",
+    "WatchDrama": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/WatchDrama.png",
+}
+
+# Display/internal aliases for Desi entries. The screenshot/MainAPI names
+# differ from some upstream manifest names. MoviesDrive MUST get a distinct
+# internalName: the existing Phisher MoviesDrive already uses "MoviesDrive"
+# in this same repo, and plugin files are stored by repo+internalName, so a
+# duplicate would collide/overwrite. Its MainAPI name is "MoviesDrive Hindi".
+# Desi vegamovies is distinct from excluded CNC VegaMoviesProvider.
+ALIASES = {
+    ("desi", "FilmFly"): {"name": "FilmyFly"},
+    ("desi", "Joya9"): {"name": "Joya9Tv"},
+    ("desi", "MoviesDrive"): {"name": "MoviesDrive Hindi",
+                               "internalName": "MoviesDrive Hindi"},
+    ("desi", "StreamHubOne"): {"name": "StreamHub One"},
+    ("desi", "The Movie Flix"): {"name": "TheMoviesFlix"},
+    ("desi", "vegamovies"): {"name": "VegaMovies"},
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
@@ -112,7 +155,8 @@ CUSTOM_ICONS = {
 # VegaMoviesProvider (VegaMovies + Rogmovies), CineDozeProvider and
 # Rtally were permanently removed by Samim and must never be re-added.
 # StreamPlay and MovieLinkBDProvider were explicitly restored by Samim
-# on 2026-12-21 and are picks above.
+# on 2026-12-21 and are picks above. Desi vegamovies was explicitly
+# picked by Samim; it is not VegaMoviesProvider and stays allowed.
 EXCLUDED = {
     "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
     "VegaMoviesProvider", "CineDozeProvider", "Rtally"}
@@ -206,7 +250,7 @@ def main():
 
     selected = []
     missing = []
-    for source, name in PICKS:
+    for pick_index, (source, name) in enumerate(PICKS):
         if name in EXCLUDED:
             print(f"ERROR: excluded plugin in PICKS: {name}", file=sys.stderr)
             sys.exit(1)
@@ -219,22 +263,31 @@ def main():
         # read from (see SOURCES note: jsDelivr branch-cache staleness).
         repo, branch, sha = pins[source]
         entry["url"] = pin_url(entry.get("url"), repo, branch, sha)
+        # Alias first so custom-icon lookup uses the final internalName.
+        entry.update(ALIASES.get((source, name), {}))
         # Approved custom icon always overrides the upstream iconUrl.
-        if name in CUSTOM_ICONS:
-            entry["iconUrl"] = CUSTOM_ICONS[name]
+        icon_key = entry.get("internalName")
+        if icon_key in CUSTOM_ICONS:
+            entry["iconUrl"] = CUSTOM_ICONS[icon_key]
         entry["_source"] = source  # provenance marker, stripped before write
+        entry["_pick"] = pick_index
         selected.append(entry)
 
     if missing:
         print("ERROR: picks missing from sources:", missing, file=sys.stderr)
         sys.exit(1)
+    internals = [p["internalName"] for p in selected]
+    if len(set(internals)) != len(internals):
+        print("ERROR: duplicate internalName in selected:", internals,
+              file=sys.stderr)
+        sys.exit(1)
 
     # Keep exactly the pick order so diffs stay readable.
-    order = {pick: i for i, pick in enumerate(PICKS)}
-    selected.sort(key=lambda p: order[(p["_source"], p["internalName"])])
+    selected.sort(key=lambda p: p["_pick"])
 
     for p in selected:
         p.pop("_source", None)
+        p.pop("_pick", None)
         if p.get("internalName") in EXCLUDED:
             print(f"ERROR: excluded plugin selected: {p['internalName']}", file=sys.stderr)
             sys.exit(1)
