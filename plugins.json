@@ -84,7 +84,7 @@
     "name": "CNC Verse"
   },
   {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
     "fileHash": "sha256-9f43d159fa470ec85664827dfce4d0cacab4abd1b92027b3bb6d7f16b653e662",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
@@ -103,6 +103,91 @@
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/MovieBoxProvider.cs3",
     "name": "MovieBoxProvider"
+  },
+  {
+    "version": 8,
+    "internalName": "MicroTV",
+    "name": "MicroTV",
+    "pluginClassName": "com.allforu.MicroTvPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "hi",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/MicroTV-v8.cs3",
+    "description": "MicroTV - Short dramas, vertical reels & full episodes (Hindi/Bangla)",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
+    "fileHash": "sha256-32401c3ef6edd1e509fa11b9daab60b721d0fe10a991a3597c9671d61210e039",
+    "fileSize": 43772
+  },
+  {
+    "version": 10,
+    "internalName": "HindiDrama",
+    "name": "HindiDrama",
+    "pluginClassName": "com.allforu.HindiDramaPlugin",
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "authors": [
+      "AllForU"
+    ],
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/HindiDrama-v10.cs3",
+    "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed poster URLs and server-source regex)",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
+    "fileHash": "sha256-c67c761729736c75807348d63fb2f0f80b6dd2cebfad6ce9562c4e3159b3e6a4",
+    "fileSize": 50030
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/ZDKSerials.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "ZDKSerials",
+    "internalName": "ZDKSerials",
+    "authors": [
+      "Phisher98"
+    ],
+    "fileSize": 183957,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/ZDKSerials.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1030453d97d1a90607a1c85c7ad1da2ec28472722527a89820cf44bf0eaa0911"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/WatchDrama.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "WatchDrama",
+    "internalName": "WatchDrama",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "WatchDrama — Free Short Drama Streaming",
+    "fileSize": 34927,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/WatchDrama.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-ae656085800cacc31ed0c0d47bc8fbd0f710bb498a2f5b63946155d5f2fd6887"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/AllMovieLandProvider.cs3",
@@ -206,7 +291,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/hdmovie2.png",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Hdmovie2.png",
     "apiVersion": 1,
     "fileHash": "sha256-4b6672ae156e8c8b30e6fcf44acf1b8ee4cdfdb2263725de73e731b5c13c7248"
   },
@@ -341,7 +426,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AniVortex.png",
     "apiVersion": 1,
     "fileHash": "sha256-f77f27f0836237cf710e3d133e9560047f4bcf3945dcaafb7436d3019d3b406a"
   },
@@ -394,25 +479,6 @@
     "fileHash": "sha256-a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/ZDKSerials.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "ZDKSerials",
-    "internalName": "ZDKSerials",
-    "authors": [
-      "Phisher98"
-    ],
-    "fileSize": 183957,
-    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-    "language": "hi",
-    "tvTypes": [
-      "TvSeries"
-    ],
-    "iconUrl": "https://zdkserials.site/wp-content/uploads/2026/03/cropped-ZD-1-1-192x192.jpg",
-    "apiVersion": 1,
-    "fileHash": "sha256-1030453d97d1a90607a1c85c7ad1da2ec28472722527a89820cf44bf0eaa0911"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
     "apiVersion": 1,
@@ -452,7 +518,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://9kmovies.info/wp-content/uploads/2025/12/cropped-9kmovies-logo-150x150.png",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/9kMovies.png",
     "apiVersion": 1,
     "fileHash": "sha256-891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95"
   },
@@ -477,7 +543,7 @@
       "AnimeMovie",
       "AsianDrama"
     ],
-    "iconUrl": "https://cinedoze.me/wp-content/uploads/2024/05/cropped-4980085-192x192.png",
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CineDoze.png",
     "apiVersion": 1,
     "fileHash": "sha256-2a229d6d0367c12ddad390c54818cf664365871b20fbe4cd70dcedf35c3cf71e"
   },
@@ -524,47 +590,179 @@
     "fileHash": "sha256-c0215d46d978f75fd1dcfb8c383524ae7ad4b534456b55005ba10ad85f6449d1"
   },
   {
-    "version": 10,
-    "internalName": "HindiDrama",
-    "name": "HindiDrama",
-    "pluginClassName": "com.allforu.HindiDramaPlugin",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/DesireMovies.cs3",
     "status": 1,
-    "apiVersion": 1,
-    "language": "en",
+    "version": 1,
+    "name": "DesireMovies",
+    "internalName": "DesireMovies",
     "authors": [
-      "AllForU"
+      "Faisal"
     ],
+    "description": "DesireMovies - Hindi Movies & Web Series",
+    "fileSize": 62570,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
     "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/HindiDrama-v10.cs3",
-    "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed poster URLs and server-source regex)",
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
-    "fileHash": "sha256-c67c761729736c75807348d63fb2f0f80b6dd2cebfad6ce9562c4e3159b3e6a4",
-    "fileSize": 50030
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DesireMovies.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c94891113d04269503fe0d5b21114ab31296bfe30687d39f8cf4d15ec2d371d7"
   },
   {
-    "version": 8,
-    "internalName": "MicroTV",
-    "name": "MicroTV",
-    "pluginClassName": "com.allforu.MicroTvPlugin",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/FilmFly.cs3",
     "status": 1,
-    "apiVersion": 1,
-    "language": "hi",
+    "version": 28,
+    "name": "FilmyFly",
+    "internalName": "FilmFly",
     "authors": [
-      "AllForU"
+      "Faisal"
     ],
+    "description": "FilmyFly Provider for Bollywood, South Hindi Dubbed, Hollywood Movies & Web Series",
+    "fileSize": 39043,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries",
+      "Anime"
     ],
-    "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/MicroTV-v8.cs3",
-    "description": "MicroTV - Short dramas, vertical reels & full episodes (Hindi/Bangla)",
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
-    "fileHash": "sha256-32401c3ef6edd1e509fa11b9daab60b721d0fe10a991a3597c9671d61210e039",
-    "fileSize": 43772
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FilmyFly.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-bc7a1e6102fb0f15f5216f229a9da0d553fc4f200b5722cc9d9a70cdff2878e9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/India4Movies.cs3",
+    "status": 1,
+    "version": 2,
+    "name": "India4Movies",
+    "internalName": "India4Movies",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "India4Movies: Download & Stream Latest Bollywood, Hollywood Hindi Dubbed, South Indian Dubbed Movies & Web Series in 480p, 720p, 1080p & 4K.",
+    "fileSize": 64599,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/India4Movies.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-120fc58921e8242d7ec3541ccab1c46fd17c1925c9624e1e2bf3173f70603c79"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/Joya9.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Joya9Tv",
+    "internalName": "Joya9",
+    "authors": [
+      "Faisal Ansari"
+    ],
+    "description": "Watch and download free movies and web series. (Use VPN in India)",
+    "fileSize": 27541,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "bn",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Joya9Tv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d58d4b7d96487d70a7d57c83dbd6a89e3c1ac27e639cbab61905035aa11f0c48"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/MoviesDrive.cs3",
+    "status": 1,
+    "version": 19,
+    "name": "MoviesDrive Hindi",
+    "internalName": "MoviesDrive Hindi",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "MoviesDrive Hindi - Hindi Dubbed Hollywood & Bollywood Content",
+    "fileSize": 47874,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDriveHindi.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c0db03d1b0c2a9cc151cca2d5e46906bba31363aa2a34aa8d4f0a85af515b4fe"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/StreamHubOne.cs3",
+    "status": 1,
+    "version": 105,
+    "name": "StreamHub One",
+    "internalName": "StreamHubOne",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
+    "fileSize": 1792391,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamHubOne.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/The Movie Flix.cs3",
+    "status": 1,
+    "version": 31,
+    "name": "TheMoviesFlix",
+    "internalName": "The Movie Flix",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "TheMoviesFlix provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+    "fileSize": 60319,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/TheMoviesFlix.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f4ae0391672976e5cf546470b8bd67bce7a0fe2b855c2ea2daf15c09991072c7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/vegamovies.cs3",
+    "status": 1,
+    "version": 21,
+    "name": "VegaMovies",
+    "internalName": "vegamovies",
+    "authors": [
+      "Faisal"
+    ],
+    "description": "VegaMovies Provider for Dual Audio, Bollywood and Hollywood Movies and TV Shows",
+    "fileSize": 85717,
+    "repositoryUrl": "https://github.com/Faisal0786/Desi",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/VegaMovies.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8643abc022dc9fb99d7b03a158f505544cafc6f872326b271810e489edf4be14"
   }
 ]
