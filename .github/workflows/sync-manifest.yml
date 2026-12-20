@@ -1,7 +1,7 @@
 name: Sync curated manifest
 
-# Keeps Samim's manifest up to date with the two source repos.
-# Every day (and on demand) it re-reads the CNC + Phisher plugin lists and
+# Keeps Samim's manifest up to date with the six source repos.
+# Every day (and on demand) it re-reads the CNC + Phisher + Redowan + Raghav + AllForU + Desi plugin lists and
 # rebuilds plugins.json with the LATEST version/URL/hash of ONLY his picks.
 # If nothing changed, no commit is made. The app then offers the update
 # automatically, like any normal repo update.
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Sync plugins from CNC + Phisher
+      - name: Sync plugins from source repos
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/sync.py
@@ -30,5 +30,5 @@ jobs:
           git config user.name "zayn-play-sync"
           git config user.email "zayn-play-sync@users.noreply.github.com"
           git add plugins.json repo.json zaynplay.json
-          git diff --cached --quiet || git commit -m "Sync plugins from CNC + Phisher (auto)"
+          git diff --cached --quiet || git commit -m "Sync plugins from source repos (auto)"
           git push
