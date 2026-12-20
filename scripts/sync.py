@@ -79,6 +79,7 @@ CUSTOM_ICONS = {
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
+    "CineDozeProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CineDozeProvider.png",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
