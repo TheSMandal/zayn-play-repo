@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Sync Samim's curated plugin list from the four source repos.
+"""Sync Samim's curated plugin list from the five source repos.
 
-Reads the CNC, Phisher, Redowan and Raghav plugins.json files, picks ONLY Samim's 24 chosen
+Reads the CNC, Phisher, Redowan, Raghav and AllForU plugins.json files, picks ONLY Samim's 26 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the
@@ -21,6 +21,7 @@ Sources:
   Phisher: https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json
   Redowan: https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json
   Raghav:  https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json
+  AllForU: https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/plugins.json
 """
 
 import hashlib
@@ -44,6 +45,7 @@ SOURCES = {
     "phisher": ("phisher98/cloudstream-extensions-phisher", "builds"),
     "redowan": ("redowan99/Redowan-CloudStream", "builds"),
     "raghav": ("KSHITIJ8473/raghav", "builds"),
+    "allforu": ("RVRBEAST76/allforu-repo", "builds"),
 }
 
 # Samim's picks, in manifest order: (source, internalName).
@@ -72,6 +74,8 @@ PICKS = [
     ("redowan", "CineDoze"),
     ("raghav", "JustPlay"),
     ("raghav", "Play4u"),
+    ("allforu", "HindiDrama"),
+    ("allforu", "MicroTV"),
 ]
 
 # Samim's approved high-quality provider icons, hosted in this repo under
@@ -96,6 +100,8 @@ CUSTOM_ICONS = {
     "MovieNestBD": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieNestBD.png",
     "JustPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/JustPlay.png",
     "Play4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Play4u.png",
+    "HindiDrama": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
+    "MicroTV": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
