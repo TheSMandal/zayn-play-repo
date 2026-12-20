@@ -510,7 +510,7 @@
     "authors": [
       "Redowan"
     ],
-    "description": "9kMovies (Info & Org) - Bollywood, Dual Audio & South Indian Movies",
+    "description": "9kMovies Info - Bollywood, Dual Audio & South Indian Movies",
     "fileSize": 58482,
     "repositoryUrl": "https://github.com/redowan99/Redowan-CloudStream",
     "language": "hi",
@@ -520,7 +520,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/9kMovies.png",
     "apiVersion": 1,
-    "fileHash": "sha256-891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95"
+    "fileHash": "sha256-891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95",
+    "apiNames": [
+      "9kMovies Info"
+    ]
   },
   {
     "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/ea1d04c692a40676b92ac97405f70a2ae443f23a/CineDoze.cs3",
