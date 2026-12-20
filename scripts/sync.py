@@ -148,11 +148,13 @@ ALIASES = {
 }
 
 # Explicit MainAPI allowlist exposed by this repo. The 9kMovies .cs3
-# registers both Info and Org internally; Samim keeps only Info.
+# registers extra inner APIs; Samim keeps only the listed API per plugin.
 # Current Zayn Play must honor apiNames when expanding/remembering APIs
 # (standard SitePlugin parsing alone does not suppress an internal API).
 CUSTOM_API_NAMES = {
     ("redowan", "9kMovies"): ["9kMovies Info"],
+    ("desi", "StreamHubOne"): ["StreamHub One"],
+    ("phisher", "StreamPlay"): ["StreamPlay"],
 }
 DESCRIPTION_OVERRIDES = {
     ("redowan", "9kMovies"): "9kMovies Info - Bollywood, Dual Audio & South Indian Movies",
