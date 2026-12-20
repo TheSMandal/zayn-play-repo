@@ -147,6 +147,17 @@ ALIASES = {
     ("desi", "vegamovies"): {"name": "VegaMovies"},
 }
 
+# Explicit MainAPI allowlist exposed by this repo. The 9kMovies .cs3
+# registers both Info and Org internally; Samim keeps only Info.
+# Current Zayn Play must honor apiNames when expanding/remembering APIs
+# (standard SitePlugin parsing alone does not suppress an internal API).
+CUSTOM_API_NAMES = {
+    ("redowan", "9kMovies"): ["9kMovies Info"],
+}
+DESCRIPTION_OVERRIDES = {
+    ("redowan", "9kMovies"): "9kMovies Info - Bollywood, Dual Audio & South Indian Movies",
+}
+
 # Never include these, even if a source repo lists them or PICKS is edited:
 # UHDmoviesProvider was
 # explicitly removed by Samim and must never be re-added by the daily
@@ -265,6 +276,12 @@ def main():
         entry["url"] = pin_url(entry.get("url"), repo, branch, sha)
         # Alias first so custom-icon lookup uses the final internalName.
         entry.update(ALIASES.get((source, name), {}))
+        api_names = CUSTOM_API_NAMES.get((source, name))
+        if api_names is not None:
+            entry["apiNames"] = api_names
+        description = DESCRIPTION_OVERRIDES.get((source, name))
+        if description is not None:
+            entry["description"] = description
         # Approved custom icon always overrides the upstream iconUrl.
         icon_key = entry.get("internalName")
         if icon_key in CUSTOM_ICONS:
