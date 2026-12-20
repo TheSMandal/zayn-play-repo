@@ -2,7 +2,7 @@ name: Sync curated manifest
 
 # Keeps Samim's manifest up to date with the two source repos.
 # Every day (and on demand) it re-reads the CNC + Phisher plugin lists and
-# rebuilds plugins.json with the LATEST version/URL/hash of ONLY his 12 picks.
+# rebuilds plugins.json with the LATEST version/URL/hash of ONLY his picks.
 # If nothing changed, no commit is made. The app then offers the update
 # automatically, like any normal repo update.
 on:
@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "zayn-play-sync"
           git config user.email "zayn-play-sync@users.noreply.github.com"
-          git add plugins.json
+          git add plugins.json repo.json zaynplay.json
           git diff --cached --quiet || git commit -m "Sync plugins from CNC + Phisher (auto)"
           git push
