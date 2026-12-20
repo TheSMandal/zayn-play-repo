@@ -105,7 +105,7 @@
     "name": "MovieBoxProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/AllMovieLandProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/AllMovieLandProvider.cs3",
     "status": 1,
     "version": 29,
     "name": "AllMovieLandProvider",
@@ -127,7 +127,7 @@
     "fileHash": "sha256-ab983c557a20aeda047e1e9321e35ecdbdc0aa9b6af2ed778d526830d8fa1e6e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/FourKHDHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/FourKHDHub.cs3",
     "status": 1,
     "version": 50,
     "name": "FourKHDHub",
@@ -148,7 +148,7 @@
     "fileHash": "sha256-bd612e813961efbac61549deaa2432624104bb23a5468a890d1df326bc5282dc"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/HDhub4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/HDhub4u.cs3",
     "status": 1,
     "version": 65,
     "name": "HDhub4u",
@@ -169,7 +169,7 @@
     "fileHash": "sha256-f6bed0f9cae24b919b437015294c87bd6c61fb2804e7339d0179f95f9f6ef7b8"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/Movies4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/Movies4u.cs3",
     "status": 1,
     "version": 27,
     "name": "Movies4u",
@@ -190,7 +190,7 @@
     "fileHash": "sha256-2cf66c160a3a60b626761470133b6cc2b23a0e6288151e00dd51da397affe87e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/Hdmovie2.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/Hdmovie2.cs3",
     "status": 1,
     "version": 13,
     "name": "Hdmovie2",
@@ -234,7 +234,7 @@
     "name": "MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/BanglaPlex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/BanglaPlex.cs3",
     "status": 1,
     "version": 12,
     "name": "BanglaPlex",
@@ -255,7 +255,7 @@
     "fileHash": "sha256-3a25080370b9fdbb9146600e1a9646362ce64c203677c9b9560358253e4e61db"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/MoviesDrive.cs3",
     "status": 1,
     "version": 40,
     "name": "MoviesDrive",
@@ -279,7 +279,7 @@
     "fileHash": "sha256-83c0d3b617fc2845955521f7e9149cbe584ea15ea3ebeede4485b28ae27548ba"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/MultiMoviesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/MultiMoviesProvider.cs3",
     "status": 1,
     "version": 59,
     "name": "MultiMoviesProvider",
@@ -301,7 +301,7 @@
     "fileHash": "sha256-35f79a16c58bbc16d160a5667a46d2926e1ef3e8f312dee6ccf5965ceccd3354"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/DudeFilms.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/003e72a02faf94e484293f2bc1911f9487aa36ac/DudeFilms.cs3",
     "status": 1,
     "version": 21,
     "name": "DudeFilms",
