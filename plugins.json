@@ -211,27 +211,6 @@
     "fileHash": "sha256-4b6672ae156e8c8b30e6fcf44acf1b8ee4cdfdb2263725de73e731b5c13c7248"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CineDozeProvider.png",
-    "fileHash": "sha256-968fc75bc82fb094e5d1dca9861f1c7675486fe3966b90ee0dd150b8cb860ad0",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 109753,
-    "status": 1,
-    "language": "bn",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 2,
-    "internalName": "CineDozeProvider",
-    "description": "Bangla, Hindi dubbed, dual audio movies and web series from CineDoze",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/CineDozeProvider.cs3",
-    "name": "CineDozeProvider"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
     "fileHash": "sha256-7a0fe52dedd546eb0b2df5c16c2e0cd08dd8bcd791ec083df6c62b26236de5a4",
     "apiVersion": 1,
@@ -320,30 +299,6 @@
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
     "apiVersion": 1,
     "fileHash": "sha256-35f79a16c58bbc16d160a5667a46d2926e1ef3e8f312dee6ccf5965ceccd3354"
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/Rtally/icon.png",
-    "fileHash": "sha256-8615e9594354d9d68bfd7fe588279552f50f78ce2974f565091aee4fea0c3f73",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 111339,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "Redowan, NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "AsianDrama"
-    ],
-    "version": 54,
-    "internalName": "Rtally",
-    "description": "Movie and TV Series provider",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/Rtally.cs3",
-    "name": "Rtally"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/4d45ff573e2d0cc2fa6ca6949d254b7766cba86e/DudeFilms.cs3",
