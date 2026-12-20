@@ -476,7 +476,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad"
+    "fileHash": "sha256-a4f96b6cdcc88e47885477ddf6a2020f8af97ba96fc7c0120c1f5b4f2b2dc7ad",
+    "apiNames": [
+      "StreamPlay"
+    ]
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
@@ -722,7 +725,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamHubOne.png",
     "apiVersion": 1,
-    "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9"
+    "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9",
+    "apiNames": [
+      "StreamHub One"
+    ]
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/The Movie Flix.cs3",
