@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync Samim's curated plugin list from the two source repos.
 
-Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 17 chosen
+Reads the CNC and Phisher plugins.json files, picks ONLY Samim's 15 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the StreamPlay,
@@ -53,12 +53,10 @@ PICKS = [
     ("phisher", "HDhub4u"),
     ("phisher", "Movies4u"),
     ("phisher", "Hdmovie2"),
-    ("cnc", "CineDozeProvider"),
     ("cnc", "MLSBDProvider"),
     ("phisher", "BanglaPlex"),
     ("phisher", "MoviesDrive"),
     ("phisher", "MultiMoviesProvider"),
-    ("cnc", "Rtally"),
     ("phisher", "DudeFilms"),
 ]
 
@@ -79,7 +77,6 @@ CUSTOM_ICONS = {
     "BanglaPlex": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "MoviesDrive": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "MultiMoviesProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
-    "CineDozeProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CineDozeProvider.png",
 }
 
 # Never include these, even if a source repo lists them or PICKS is edited:
@@ -87,11 +84,13 @@ CUSTOM_ICONS = {
 # explicitly removed by Samim and must never be re-added by the daily
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
-# VegaMoviesProvider (VegaMovies + Rogmovies) and MovieLinkBDProvider were
-# permanently removed by Samim on 2026-12-20 and must never be re-added.
+# VegaMoviesProvider (VegaMovies + Rogmovies), MovieLinkBDProvider,
+# CineDozeProvider and Rtally were permanently removed by Samim on
+# 2026-12-20 and must never be re-added.
 EXCLUDED = {
     "StreamPlay", "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
-    "VegaMoviesProvider", "MovieLinkBDProvider"}
+    "VegaMoviesProvider", "MovieLinkBDProvider",
+    "CineDozeProvider", "Rtally"}
 
 
 def fetch(url):
