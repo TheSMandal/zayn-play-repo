@@ -54,10 +54,10 @@ SOURCES = {
 # Samim's picks, in manifest order: (source, internalName).
 PICKS = [
     ("cnc", "CastleTvProvider"),
-    ("cnc", "MovieBoxProviderIN"),
     ("cnc", "SonyLIVProvider"),
     ("cnc", "CNC Verse"),
     ("cnc", "MovieBoxProvider"),
+    ("cnc", "MovieBoxProviderIN"),
     ("allforu", "MicroTV"),
     ("allforu", "HindiDrama"),
     ("phisher", "ZDKSerials"),
