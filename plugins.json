@@ -119,7 +119,7 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/MicroTV-v8.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/21b74962b586cd00d5ef510e350d6214d2931605/MicroTV-v8.cs3",
     "description": "MicroTV - Short dramas, vertical reels & full episodes (Hindi/Bangla)",
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
     "fileHash": "sha256-32401c3ef6edd1e509fa11b9daab60b721d0fe10a991a3597c9671d61210e039",
@@ -142,7 +142,7 @@
       "Movie"
     ],
     "repositoryUrl": "https://github.com/RVRBEAST76/allforu-repo",
-    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/a9139e7cb5fbbee54153f04a14340f5ef10a59f6/HindiDrama-v10.cs3",
+    "url": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/21b74962b586cd00d5ef510e350d6214d2931605/HindiDrama-v10.cs3",
     "description": "HindiDrama - Hindi-dubbed Korean, Chinese, Japanese & Indian dramas: Top 10, latest episodes, latest added, categories, search & HLS playback (v10 fixed poster URLs and server-source regex)",
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
     "fileHash": "sha256-c67c761729736c75807348d63fb2f0f80b6dd2cebfad6ce9562c4e3159b3e6a4",
@@ -168,7 +168,7 @@
     "fileHash": "sha256-1030453d97d1a90607a1c85c7ad1da2ec28472722527a89820cf44bf0eaa0911"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/WatchDrama.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/WatchDrama.cs3",
     "status": 1,
     "version": 1,
     "name": "WatchDrama",
@@ -575,7 +575,7 @@
     "fileHash": "sha256-7b5b88297374b2a45bd564386441a98221df31bc9826da136c50735696df0e5d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/DesireMovies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/DesireMovies.cs3",
     "status": 1,
     "version": 1,
     "name": "DesireMovies",
@@ -596,7 +596,7 @@
     "fileHash": "sha256-c94891113d04269503fe0d5b21114ab31296bfe30687d39f8cf4d15ec2d371d7"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/FilmFly.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/FilmFly.cs3",
     "status": 1,
     "version": 28,
     "name": "FilmyFly",
@@ -618,7 +618,7 @@
     "fileHash": "sha256-bc7a1e6102fb0f15f5216f229a9da0d553fc4f200b5722cc9d9a70cdff2878e9"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/India4Movies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/India4Movies.cs3",
     "status": 1,
     "version": 2,
     "name": "India4Movies",
@@ -639,7 +639,7 @@
     "fileHash": "sha256-120fc58921e8242d7ec3541ccab1c46fd17c1925c9624e1e2bf3173f70603c79"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/Joya9.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/Joya9.cs3",
     "status": 1,
     "version": 3,
     "name": "Joya9Tv",
@@ -661,7 +661,7 @@
     "fileHash": "sha256-d58d4b7d96487d70a7d57c83dbd6a89e3c1ac27e639cbab61905035aa11f0c48"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/MoviesDrive.cs3",
     "status": 1,
     "version": 19,
     "name": "MoviesDrive Hindi",
@@ -683,16 +683,16 @@
     "fileHash": "sha256-c0db03d1b0c2a9cc151cca2d5e46906bba31363aa2a34aa8d4f0a85af515b4fe"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/StreamHubOne.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/StreamHubOne.cs3",
     "status": 1,
-    "version": 105,
+    "version": 107,
     "name": "StreamHub One",
     "internalName": "StreamHubOne",
     "authors": [
       "Faisal"
     ],
     "description": "StreamHub -  Multilingual provider Non-Stop Solution For Streaming Movies/Tv series & Anime ",
-    "fileSize": 1792391,
+    "fileSize": 1808818,
     "repositoryUrl": "https://github.com/Faisal0786/Desi",
     "language": "hi",
     "tvTypes": [
@@ -704,13 +704,13 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamHubOne.png",
     "apiVersion": 1,
-    "fileHash": "sha256-31cfd495a3f756131dfb133372abbb11768234ef29a79b14bedd68da564c26a9",
+    "fileHash": "sha256-c490b3b76248ba8c3a6b2fe997560a568d210e28f74968898a54fcc25843767a",
     "apiNames": [
       "StreamHub One"
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/The Movie Flix.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/The Movie Flix.cs3",
     "status": 1,
     "version": 31,
     "name": "TheMoviesFlix",
@@ -732,7 +732,7 @@
     "fileHash": "sha256-f4ae0391672976e5cf546470b8bd67bce7a0fe2b855c2ea2daf15c09991072c7"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/04f91d4b362554c8606befad9b53f585f85beb84/vegamovies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/52296f353d2a504bb94b835e3994add9526cd95f/vegamovies.cs3",
     "status": 1,
     "version": 21,
     "name": "VegaMovies",
