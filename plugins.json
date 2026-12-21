@@ -149,7 +149,7 @@
     "fileSize": 50030
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/ZDKSerials.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/ZDKSerials.cs3",
     "status": 1,
     "version": 3,
     "name": "ZDKSerials",
@@ -190,7 +190,7 @@
     "fileHash": "sha256-ae656085800cacc31ed0c0d47bc8fbd0f710bb498a2f5b63946155d5f2fd6887"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/AllMovieLandProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/AllMovieLandProvider.cs3",
     "status": 1,
     "version": 29,
     "name": "AllMovieLandProvider",
@@ -212,7 +212,7 @@
     "fileHash": "sha256-ab983c557a20aeda047e1e9321e35ecdbdc0aa9b6af2ed778d526830d8fa1e6e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/FourKHDHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/FourKHDHub.cs3",
     "status": 1,
     "version": 50,
     "name": "FourKHDHub",
@@ -233,7 +233,7 @@
     "fileHash": "sha256-bd612e813961efbac61549deaa2432624104bb23a5468a890d1df326bc5282dc"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/HDhub4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/HDhub4u.cs3",
     "status": 1,
     "version": 65,
     "name": "HDhub4u",
@@ -254,7 +254,7 @@
     "fileHash": "sha256-f6bed0f9cae24b919b437015294c87bd6c61fb2804e7339d0179f95f9f6ef7b8"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/Movies4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/Movies4u.cs3",
     "status": 1,
     "version": 27,
     "name": "Movies4u",
@@ -275,7 +275,7 @@
     "fileHash": "sha256-2cf66c160a3a60b626761470133b6cc2b23a0e6288151e00dd51da397affe87e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/Hdmovie2.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/Hdmovie2.cs3",
     "status": 1,
     "version": 13,
     "name": "Hdmovie2",
@@ -319,7 +319,7 @@
     "name": "MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/BanglaPlex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/BanglaPlex.cs3",
     "status": 1,
     "version": 12,
     "name": "BanglaPlex",
@@ -340,7 +340,7 @@
     "fileHash": "sha256-3a25080370b9fdbb9146600e1a9646362ce64c203677c9b9560358253e4e61db"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/MoviesDrive.cs3",
     "status": 1,
     "version": 40,
     "name": "MoviesDrive",
@@ -364,7 +364,7 @@
     "fileHash": "sha256-83c0d3b617fc2845955521f7e9149cbe584ea15ea3ebeede4485b28ae27548ba"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/MultiMoviesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/MultiMoviesProvider.cs3",
     "status": 1,
     "version": 59,
     "name": "MultiMoviesProvider",
@@ -386,7 +386,7 @@
     "fileHash": "sha256-35f79a16c58bbc16d160a5667a46d2926e1ef3e8f312dee6ccf5965ceccd3354"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/DudeFilms.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/DudeFilms.cs3",
     "status": 1,
     "version": 21,
     "name": "DudeFilms",
@@ -407,7 +407,7 @@
     "fileHash": "sha256-36973c75a442955c7d399608d23a556de212f04e678c044b49a4f780f1f6079e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/AniVortex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/AniVortex.cs3",
     "status": 1,
     "version": 20,
     "name": "AniVortex",
@@ -431,7 +431,7 @@
     "fileHash": "sha256-f77f27f0836237cf710e3d133e9560047f4bcf3945dcaafb7436d3019d3b406a"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/MovieNestBD.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/MovieNestBD.cs3",
     "status": 1,
     "version": 6,
     "name": "MovieNestBD",
@@ -453,7 +453,7 @@
     "fileHash": "sha256-1c3670396551bfb47133a0d77df3e39b8887f8918c8d701f0f6ee966ad42070e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/39e30f3cd20125d60d07066feac2d660f8fd9f22/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/d28da88c078d094e9a3b6cf7637d47ae812951db/StreamPlay.cs3",
     "status": 1,
     "version": 766,
     "name": "StreamPlay",
