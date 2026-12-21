@@ -79,7 +79,6 @@ PICKS = [
     ("redowan", "9kMovies"),
     ("redowan", "CineDoze"),
     ("raghav", "JustPlay"),
-    ("raghav", "Play4u"),
     ("desi", "DesireMovies"),
     ("desi", "FilmFly"),
     ("desi", "India4Movies"),
@@ -111,7 +110,6 @@ CUSTOM_ICONS = {
     "MovieLinkBDProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
     "MovieNestBD": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieNestBD.png",
     "JustPlay": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/JustPlay.png",
-    "Play4u": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Play4u.png",
     "HindiDrama": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HindiDrama.png",
     "MicroTV": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MicroTV.jpg",
     "MovieBoxProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
@@ -170,9 +168,11 @@ DESCRIPTION_OVERRIDES = {
 # StreamPlay and MovieLinkBDProvider were explicitly restored by Samim
 # on 2026-12-21 and are picks above. Desi vegamovies was explicitly
 # picked by Samim; it is not VegaMoviesProvider and stays allowed.
+# Play4u was permanently removed by Samim on 2026-12-21 and must
+# never be re-added by the daily auto-sync.
 EXCLUDED = {
     "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
-    "VegaMoviesProvider", "CineDozeProvider", "Rtally"}
+    "VegaMoviesProvider", "CineDozeProvider", "Rtally", "Play4u"}
 
 
 def fetch(url):
