@@ -21,27 +21,6 @@
     "name": "CastleTvProvider"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
-    "fileHash": "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 93561,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 58,
-    "internalName": "MovieBoxProviderIN",
-    "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/MovieBoxProviderIN.cs3",
-    "name": "MovieBoxProviderIN"
-  },
-  {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/SonyLIVProvider.png",
     "fileHash": "sha256-210cac2137bb3fb5baab7996a764714253db342e956e6ccdd1898f0fc305b4ad",
     "apiVersion": 1,
@@ -103,6 +82,27 @@
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/MovieBoxProvider.cs3",
     "name": "MovieBoxProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
+    "fileHash": "sha256-33e5375e2ab72bbac7d8cad431157c829155a417aab79439bbd6d926d24aaf6d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
+    "fileSize": 93561,
+    "status": 1,
+    "language": "ta",
+    "authors": [
+      "NivinCNC"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 58,
+    "internalName": "MovieBoxProviderIN",
+    "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/1d95dbd31845720bdaf19e83ebc94dea552a73a9/MovieBoxProviderIN.cs3",
+    "name": "MovieBoxProviderIN"
   },
   {
     "version": 8,
