@@ -149,7 +149,7 @@
     "fileSize": 50030
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/ZDKSerials.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/ZDKSerials.cs3",
     "status": 1,
     "version": 3,
     "name": "ZDKSerials",
@@ -157,7 +157,7 @@
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 184055,
+    "fileSize": 184878,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -165,7 +165,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/ZDKSerials.png",
     "apiVersion": 1,
-    "fileHash": "sha256-7fab95c9a3b90979f681c51ef6d2e13adce42989e22bfafd2a4eaf90d018f046"
+    "fileHash": "sha256-bfd5871f3aea67dbbefff6176353145f27f4d0d120c86a5aa4db78aac160e775"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/WatchDrama.cs3",
@@ -190,16 +190,16 @@
     "fileHash": "sha256-fe7469eef18b7f41f1e3b5065da06962af3cf3b31ed3028defe2e7a44946bdb3"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/AllMovieLandProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/AllMovieLandProvider.cs3",
     "status": 1,
-    "version": 29,
+    "version": 31,
     "name": "AllMovieLandProvider",
     "internalName": "AllMovieLandProvider",
     "authors": [
       "Phisher98"
     ],
     "description": "Indian MultiLanguage Provider (Mostly Hindi)",
-    "fileSize": 218749,
+    "fileSize": 223550,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -209,19 +209,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AllMovieLandProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-51581857e7c29440c76d6333bb5a83e2c7b96eabec48fb205b07c03c8c6bfbcb"
+    "fileHash": "sha256-eeca6df3ef7161a5524bc5f1f005988e93347da571422d79529f2890cd3beb85"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/FourKHDHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/FourKHDHub.cs3",
     "status": 1,
-    "version": 50,
+    "version": 52,
     "name": "FourKHDHub",
     "internalName": "FourKHDHub",
     "authors": [
       "Phisher98"
     ],
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 254703,
+    "fileSize": 263802,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -230,18 +230,18 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/FourKHDHub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-78904224853eabbf03fdbc9264f9ea2530399d59f27bb5882433457c485b2347"
+    "fileHash": "sha256-293573dc466624fbd77cc6d2f85b834859621b3184d4062cd8871ee361ec3559"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/HDhub4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/HDhub4u.cs3",
     "status": 1,
-    "version": 65,
+    "version": 68,
     "name": "HDhub4u",
     "internalName": "HDhub4u",
     "authors": [
       "Phisher98"
     ],
-    "fileSize": 271031,
+    "fileSize": 279384,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -251,19 +251,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/HDhub4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9c862c423d82829fd32a73a308a16b69e44406ad7bc097299d6966b66304b6a0"
+    "fileHash": "sha256-f903ace54f7494d6889f1d4581071aba5c94c7c5f349b7e5efead7ad075338f4"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/Movies4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/Movies4u.cs3",
     "status": 1,
-    "version": 27,
+    "version": 30,
     "name": "Movies4u",
     "internalName": "Movies4u",
     "authors": [
       "Phisher98"
     ],
     "description": "Movies4u",
-    "fileSize": 281426,
+    "fileSize": 292437,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -272,10 +272,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Movies4u.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0dc6d2d592910ec4430ac7476e36622c33b65590b7e93013377f5b12788322cd"
+    "fileHash": "sha256-4e049e154dfbb34a6ec5eab6c1ad03234689b42e4e9eb6dd7426ab89c7732a61"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/Hdmovie2.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/Hdmovie2.cs3",
     "status": 1,
     "version": 13,
     "name": "Hdmovie2",
@@ -284,7 +284,7 @@
       "Phisher98"
     ],
     "description": "Hdmovie2",
-    "fileSize": 260254,
+    "fileSize": 261121,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -293,7 +293,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/Hdmovie2.png",
     "apiVersion": 1,
-    "fileHash": "sha256-05d0ebc09d51bdc8ecc074349392ad75e1c91cb1e14f66452f5d8c13fcef7a1b"
+    "fileHash": "sha256-c8615cd1cd25a6298d93396f413337e6ed7568c4be974e660ee819089708e97c"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MLSBDProvider.png",
@@ -319,7 +319,7 @@
     "name": "MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/BanglaPlex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/BanglaPlex.cs3",
     "status": 1,
     "version": 12,
     "name": "BanglaPlex",
@@ -328,7 +328,7 @@
       "Phisher98"
     ],
     "description": "BanglaPlex",
-    "fileSize": 188731,
+    "fileSize": 189504,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "bn",
     "tvTypes": [
@@ -337,12 +337,12 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/BanglaPlex.png",
     "apiVersion": 1,
-    "fileHash": "sha256-bce3b381867f14a6a286ae13187043886322e687d3e6198df7fed59587799004"
+    "fileHash": "sha256-3b8457bf86b40fd940a091f3adb2f19ddeb3c7444663746ab08c6c8860d6ee02"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/MoviesDrive.cs3",
     "status": 1,
-    "version": 40,
+    "version": 42,
     "name": "MoviesDrive",
     "internalName": "MoviesDrive",
     "authors": [
@@ -350,7 +350,7 @@
       "Phisher98"
     ],
     "description": "High Quality Movies and TV Shows",
-    "fileSize": 284941,
+    "fileSize": 287252,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -361,10 +361,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MoviesDrive.png",
     "apiVersion": 1,
-    "fileHash": "sha256-a8ced48af33c917082ecddd8ceb4a6bbaa99ef8fcb9f4f5905ead863a7f42e46"
+    "fileHash": "sha256-d5ee203851554bdd646a65c75fafc5a63a8168664b153ef9392ba135d517579f"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/MultiMoviesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/MultiMoviesProvider.cs3",
     "status": 1,
     "version": 59,
     "name": "MultiMoviesProvider",
@@ -373,7 +373,7 @@
       "Phisher98"
     ],
     "description": "Indian Multi-language HD Provider",
-    "fileSize": 273969,
+    "fileSize": 274659,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -383,10 +383,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MultiMoviesProvider.png",
     "apiVersion": 1,
-    "fileHash": "sha256-e52e32124f3961b62ba1e4c75417ec482b70209ecb6f2576220c91560a67ec92"
+    "fileHash": "sha256-2c996f7dd2b35d44e9d4d4fdf30a8ed0aaabfeeadfb073f71868b9d73806640f"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/DudeFilms.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/DudeFilms.cs3",
     "status": 1,
     "version": 21,
     "name": "DudeFilms",
@@ -395,7 +395,7 @@
       "Phisher98"
     ],
     "description": "Watch Movies & TvSeries (Multi-Lang)",
-    "fileSize": 258088,
+    "fileSize": 258946,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -404,19 +404,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/DudeFilms.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b8d13b109c92b27235fafa1ba2b8994b22173d52b077832f49ca97e4f4cac1b6"
+    "fileHash": "sha256-d5d8d1c487841b89b68aebbb7547f199ddc1e4d99a72c4f228c19d9dafddaf35"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/AniVortex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/AniVortex.cs3",
     "status": 1,
-    "version": 20,
+    "version": 22,
     "name": "AniVortex",
     "internalName": "AniVortex",
     "authors": [
       "Phisher98"
     ],
     "description": "AniVortex — Anime, movies & TV series streaming",
-    "fileSize": 336910,
+    "fileSize": 339883,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "hi",
     "tvTypes": [
@@ -428,19 +428,19 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/AniVortex.png",
     "apiVersion": 1,
-    "fileHash": "sha256-02fea79e873bd5701f5cd201d3ae8f18247f7560439162bc68b960509c9ecb7f"
+    "fileHash": "sha256-5e3b2681ad65a9403217507a135fdfd3eb64c4001f69fcbb23fa94b7fd9a2b57"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/MovieNestBD.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/MovieNestBD.cs3",
     "status": 1,
-    "version": 6,
+    "version": 8,
     "name": "MovieNestBD",
     "internalName": "MovieNestBD",
     "authors": [
       "Phisher98"
     ],
     "description": "Watch Movies & TV Series from MovieNestBD",
-    "fileSize": 279880,
+    "fileSize": 284539,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "bn",
     "tvTypes": [
@@ -450,12 +450,12 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieNestBD.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c98e355761d046a1f58d0e41dd9018deb71ab256d3624d724f3c7f36a8de67b9"
+    "fileHash": "sha256-9329a5d224129b2fd3c77f9da34d89f10def79d135af6c5fc429e81fef71d171"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/5f071e543bbec147430140713850074d0cdeeab4/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/085b4d13f46079d71fbc8f64de67afeb1523a099/StreamPlay.cs3",
     "status": 1,
-    "version": 774,
+    "version": 776,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -463,7 +463,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2575266,
+    "fileSize": 2575586,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -476,7 +476,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/StreamPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d6abfa19c4c2f173c064755240e163cce9058b6f5dc040f222c39033957159aa",
+    "fileHash": "sha256-c8f4331f42810ef9abab70280fe2c6a1a3f81edbc119506049b7b89e25782f09",
     "apiNames": [
       "StreamPlay"
     ]
@@ -554,7 +554,7 @@
     "fileHash": "sha256-2a229d6d0367c12ddad390c54818cf664365871b20fbe4cd70dcedf35c3cf71e"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/c82d3008ccaa0b2278c34c4b37bfbcb983d24b6f/JustPlay.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/8acb7d34076409040e8cc0a52ae5cb33eb6f7a09/JustPlay.cs3",
     "status": 1,
     "version": 64,
     "name": "JustPlay",
