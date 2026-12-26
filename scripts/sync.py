@@ -167,6 +167,14 @@ CUSTOM_API_NAMES = {
     ("desi", "StreamHubOne"): ["StreamHub One"],
     ("phisher", "StreamPlay"): ["StreamPlay"],
 }
+# Denylist twin of CUSTOM_API_NAMES: the removed inners by name, so
+# suppression also holds on name-only paths and even if a whitelist
+# read fails open. Samim removed these three; they must not return.
+CUSTOM_HIDDEN_API_NAMES = {
+    ("redowan", "9kMovies"): ["9kMovies Org"],
+    ("desi", "StreamHubOne"): ["Cwunchyroll"],
+    ("phisher", "StreamPlay"): ["StreamPlay-Anime"],
+}
 DESCRIPTION_OVERRIDES = {
     ("redowan", "9kMovies"): "9kMovies Info - Bollywood, Dual Audio & South Indian Movies",
 }
@@ -384,6 +392,9 @@ def main():
             api_names = CUSTOM_API_NAMES.get((source, name))
             if api_names is not None:
                 entry["apiNames"] = api_names
+            hidden_api_names = CUSTOM_HIDDEN_API_NAMES.get((source, name))
+            if hidden_api_names is not None:
+                entry["hiddenApiNames"] = hidden_api_names
             description = DESCRIPTION_OVERRIDES.get((source, name))
             if description is not None:
                 entry["description"] = description
