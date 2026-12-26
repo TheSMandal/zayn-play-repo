@@ -1,14 +1,5 @@
-name: Sync curated manifest
+name: Update
 
-# Keeps Samim's manifest up to date with the six source repos.
-# Every hour (and on demand) it re-reads the CNC + Phisher + Redowan + Raghav + AllForU + Desi plugin lists and
-# rebuilds plugins.json with the LATEST version/URL/hash of ONLY his picks.
-# If nothing changed, no commit is made. The app then offers the update
-# automatically, like any normal repo update.
-# If ONE source fails, its previous entries are preserved, the other
-# five still sync and are committed, and only then does the job fail -
-# so a source failure is visible as a red run, never silent, and never
-# blocks the other sources.
 on:
   schedule:
     - cron: "17 * * * *" # hourly (upstream updates several times a day; daily left repo stale)
@@ -17,7 +8,6 @@ on:
 permissions:
   contents: write
 
-# Hourly schedule + manual dispatch must never race each other on push.
 concurrency:
   group: sync-manifest
   cancel-in-progress: false
@@ -30,20 +20,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Sync plugins from source repos
+      - name: Update files
         id: sync
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/sync.py
       - name: Commit if changed
         run: |
-          git config user.name "zayn-play-sync"
-          git config user.email "zayn-play-sync@users.noreply.github.com"
+          git config user.name "update"
+          git config user.email "update@users.noreply.github.com"
           git add plugins.json repo.json zaynplay.json
-          git diff --cached --quiet || git commit -m "Sync plugins from source repos (auto)"
+          git diff --cached --quiet || git commit -m "Update files"
           git push || { git pull --rebase && git push; }
       - name: Fail run if a source failed (after committing the rest)
         if: steps.sync.outputs.sync_failed == 'true'
         run: |
-          echo "::error::One or more upstream sources failed (failed_sources=${{ steps.sync.outputs.failed_sources }}). Previous entries for those were preserved and the other sources were synced and committed above. See the sync step log / run summary for the per-source status."
+          echo "::error::Update incomplete (failed=${{ steps.sync.outputs.failed_sources }})"
           exit 1
