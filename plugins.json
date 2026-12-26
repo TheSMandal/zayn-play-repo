@@ -479,6 +479,9 @@
     "fileHash": "sha256-ba0a8045ea4172579081ad0cdfb3498e137854e88254acc1195d37cf268b9a68",
     "apiNames": [
       "StreamPlay"
+    ],
+    "hiddenApiNames": [
+      "StreamPlay-Anime"
     ]
   },
   {
@@ -526,6 +529,9 @@
     "fileHash": "sha256-891daf585f24ca9691f09121025271d5939c59b90f557be79a6ba9448fffaf95",
     "apiNames": [
       "9kMovies Info"
+    ],
+    "hiddenApiNames": [
+      "9kMovies Org"
     ]
   },
   {
@@ -707,6 +713,9 @@
     "fileHash": "sha256-87e9e4ef6fa699cd911cf7ef422348862e63951db04a5d57b2dba902978bb5c4",
     "apiNames": [
       "StreamHub One"
+    ],
+    "hiddenApiNames": [
+      "Cwunchyroll"
     ]
   },
   {
