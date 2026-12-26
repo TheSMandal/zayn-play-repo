@@ -46,11 +46,13 @@ https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/repo.json
 ## How auto-update works
 
 The plugin files themselves stay hosted in the original repos — this repo only
-lists them. A scheduled job (`.github/workflows/sync-manifest.yml`, daily at
-03:00 UTC, plus manual run) re-reads the CNC + Phisher + Redowan + Raghav +
+lists them. A scheduled job (`.github/workflows/sync-manifest.yml`, hourly,
+plus manual run) re-reads the CNC + Phisher + Redowan + Raghav +
 AllForU + Desi plugin lists and rebuilds `plugins.json` with the latest
 version, download link and hash of each picked plugin, preserving Samim's
-order and custom icons. When a source repo updates a plugin, the new version
+order and custom icons. If one source fails, its previous entries are kept,
+the other sources still update, and the run is marked failed so the
+problem is visible. When a source repo updates a plugin, the new version
 appears here automatically, and the app offers the update like any normal
 repo update. Nothing to do by hand.
 
