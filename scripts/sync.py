@@ -2,18 +2,30 @@
 """Sync Samim's curated plugin list from the six source repos.
 
 Reads the CNC, Phisher, Redowan, Raghav, AllForU and Desi plugins.json files,
-picks ONLY Samim's 35 chosen
+picks ONLY Samim's 34 chosen
 plugins, and rewrites plugins.json with the LATEST version, URL, fileHash
 and fileSize from the sources. Custom iconUrls (CUSTOM_ICONS, hosted in
 this repo's icons/ folder), the pick order below, and the
 UHDmoviesProvider, IStreamFlare, Cinefreak, VegaMoviesProvider,
-CineDozeProvider and Rtally exclusions are preserved on every sync.
+CineDozeProvider, Rtally and Play4u exclusions are preserved on every sync.
+
+Failure behaviour (2026-12-27): every source is fetched fresh each run
+(HEAD resolved via the GitHub API, manifest + .cs3 pinned to that commit).
+If ONE source fails (HEAD unresolvable, manifest fetch error, a pick
+missing upstream, or a .cs3 URL that cannot be commit-pinned), that
+source's previous entries are preserved exactly and the other five
+sources still update. The failure is never silent: it is printed as a
+GitHub Actions ::error:: annotation, listed in the per-source summary
+(log + step summary), exported as sync_failed=true, and the workflow
+fails the job AFTER committing the partial update. Nothing is written
+at all only when a pick has no previous entry to preserve, or on a
+duplicate/excluded internalName.
 
 Each pick is (source, internalName): the source matters because the same
 internalName can exist in BOTH repos with different versions.
 Only the designated source's entry is ever taken.
 
-Run by .github/workflows/sync-manifest.yml every day + on demand.
+Run by .github/workflows/sync-manifest.yml every hour + on demand.
 Safe to run repeatedly: if nothing changed, plugins.json is byte-identical
 and no commit is made.
 
@@ -31,6 +43,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 # (owner/repo, branch) per source. The branch HEAD commit is resolved
@@ -91,7 +104,7 @@ PICKS = [
 
 # Samim's approved high-quality provider icons, hosted in this repo under
 # icons/ (512x512 PNG). These ALWAYS win over the upstream iconUrl, so the
-# daily sync can never revert them to the low-quality source icons.
+# hourly sync can never revert them to the low-quality source icons.
 CUSTOM_ICONS = {
     "CastleTvProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/CastleTvProvider.png",
     "SonyLIVProvider": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/SonyLIVProvider.png",
@@ -160,7 +173,7 @@ DESCRIPTION_OVERRIDES = {
 
 # Never include these, even if a source repo lists them or PICKS is edited:
 # UHDmoviesProvider was
-# explicitly removed by Samim and must never be re-added by the daily
+# explicitly removed by Samim and must never be re-added by the hourly
 # auto-sync. IStreamFlare was likewise explicitly removed by Samim.
 # Cinefreak was removed by Samim on 2026-12-18 and must never be re-added.
 # VegaMoviesProvider (VegaMovies + Rogmovies), CineDozeProvider and
@@ -169,54 +182,92 @@ DESCRIPTION_OVERRIDES = {
 # on 2026-12-21 and are picks above. Desi vegamovies was explicitly
 # picked by Samim; it is not VegaMoviesProvider and stays allowed.
 # Play4u was permanently removed by Samim on 2026-12-21 and must
-# never be re-added by the daily auto-sync.
+# never be re-added by the hourly auto-sync.
 EXCLUDED = {
     "UHDmoviesProvider", "IStreamFlare", "Cinefreak",
     "VegaMoviesProvider", "CineDozeProvider", "Rtally", "Play4u"}
 
 
+class SourceError(Exception):
+    """One upstream source failed; its previous entries are preserved."""
+
+
+def _get_json(url, headers=None, attempts=3):
+    """GET JSON with a few retries so a transient blip is not a failure."""
+    last = None
+    for attempt in range(1, attempts + 1):
+        try:
+            req = urllib.request.Request(
+                url, headers={"User-Agent": "zayn-play-repo-sync/1.0",
+                              **(headers or {})})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except Exception as e:  # network / HTTP / bad JSON: retry, then raise
+            last = e
+            if attempt < attempts:
+                print(f"WARNING: GET {url} failed ({e}); "
+                      f"retry {attempt + 1}/{attempts}", file=sys.stderr)
+                time.sleep(5 * attempt)
+    raise SourceError(f"GET {url} failed after {attempts} attempts: {last}")
+
+
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "zayn-play-repo-sync/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    return _get_json(url)
 
 
 def resolve_head(repo, branch):
-    """HEAD commit SHA of repo@branch, or None if the API is unreachable.
+    """HEAD commit SHA of repo@branch; raises SourceError on failure.
 
     Uses GH_TOKEN/GITHUB_TOKEN when present (the sync workflow passes
-    the Actions token) so the daily run is not rate-limited.
+    the Actions token) so the hourly run is not rate-limited. There is
+    deliberately NO branch-URL fallback: shipping unpinned branch URLs
+    can serve a stale cached .cs3 against a new manifest, so a source
+    whose HEAD cannot be resolved keeps its previous pinned entries
+    for this run and the failure is reported (see module docstring).
     """
     url = f"https://api.github.com/repos/{repo}/branches/{branch}"
-    headers = {
-        "User-Agent": "zayn-play-repo-sync/1.0",
-        "Accept": "application/vnd.github+json",
-    }
+    headers = {"Accept": "application/vnd.github+json"}
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    try:
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)["commit"]["sha"]
-    except Exception as e:  # network / rate limit: fall back to branch URLs
-        print(f"WARNING: could not resolve {repo}@{branch} HEAD ({e}); "
-              "falling back to branch URLs for this source", file=sys.stderr)
-        return None
+    sha = _get_json(url, headers=headers)["commit"]["sha"]
+    if not re.fullmatch(r"[0-9a-f]{40}", sha or ""):
+        raise SourceError(f"{repo}@{branch} HEAD is not a commit SHA: {sha!r}")
+    return sha
 
 
 def pin_url(url, repo, branch, sha):
-    """Rewrite a raw branch URL for repo to the pinned commit URL."""
+    """Rewrite a branch URL for repo to the pinned commit URL.
+
+    Handles the raw, jsDelivr and github.com/raw branch forms, and an
+    already-pinned URL for the same commit. Returns None when the URL
+    cannot be pinned, so the caller preserves the previous entry and
+    reports it instead of silently shipping a cacheable branch URL.
+    """
     if not sha or not url:
+        return None
+    if url.startswith(f"https://raw.githubusercontent.com/{repo}/{sha}/"):
         return url
-    pattern = re.compile(
-        r"^(https://raw\.githubusercontent\.com/"
-        + re.escape(repo)
-        + r")/(?:refs/heads/)?"
-        + re.escape(branch)
-        + r"/"
-    )
-    return pattern.sub(r"\1/" + sha + "/", url, count=1)
+    patterns = [
+        r"^https://raw\.githubusercontent\.com/" + re.escape(repo)
+        + r"/(?:refs/heads/)?" + re.escape(branch) + r"/",
+        r"^https://cdn\.jsdelivr\.net/gh/" + re.escape(repo)
+        + r"@(?:refs/heads/)?" + re.escape(branch) + r"/",
+        r"^https://github\.com/" + re.escape(repo)
+        + r"/raw/(?:refs/heads/)?" + re.escape(branch) + r"/",
+    ]
+    for pattern in patterns:
+        pinned, n = re.subn(
+            pattern,
+            f"https://raw.githubusercontent.com/{repo}/{sha}/",
+            url, count=1)
+        if n:
+            return pinned
+    return None
+
+
+def final_internal_name(source, name):
+    return ALIASES.get((source, name), {}).get("internalName", name)
 
 
 def update_manifest_plugin_lists(plugins_bytes):
@@ -242,62 +293,121 @@ def update_manifest_plugin_lists(plugins_bytes):
 
 
 def main():
-    old = {}
+    # Previous entries, keyed by final internalName, so a failed source
+    # or pick can be preserved exactly (order/icon/apiNames/pinned URL).
+    old_entries = {}
     try:
         with open("plugins.json", encoding="utf-8") as f:
             for p in json.load(f):
-                # the file holds at most one entry per internalName
-                old[p["internalName"]] = p.get("version")
+                old_entries[p["internalName"]] = p
     except FileNotFoundError:
         pass
 
+    failures = []  # human-readable, one per failed source/pick
+
+    def report_failure(message):
+        failures.append(message)
+        # ::error:: is a GitHub Actions annotation: visible on the run
+        # page, not just buried in the log.
+        print(f"::error::{message}", file=sys.stderr)
+        print(f"ERROR: {message}", file=sys.stderr)
+
+    # Fetch every source fresh, independently: one source failing must
+    # not block the other five.
     by_source = {}
     pins = {}
+    source_status = {}
     for key, (repo, branch) in SOURCES.items():
-        sha = resolve_head(repo, branch)
-        pins[key] = (repo, branch, sha)
-        ref = sha or branch
-        data = fetch(f"https://raw.githubusercontent.com/{repo}/{ref}/plugins.json")
-        plugs = data if isinstance(data, list) else data.get("plugins", [])
-        by_source[key] = {p.get("internalName"): p for p in plugs}
+        try:
+            sha = resolve_head(repo, branch)
+            data = fetch(
+                f"https://raw.githubusercontent.com/{repo}/{sha}/plugins.json")
+            plugs = data if isinstance(data, list) else data.get("plugins", [])
+            if not plugs:
+                raise SourceError(f"{repo}@{sha[:12]} plugins.json is empty")
+            by_source[key] = {p.get("internalName"): p for p in plugs}
+            pins[key] = (repo, branch, sha)
+            source_status[key] = f"OK {repo}@{branch} {sha[:12]}"
+        except Exception as e:
+            by_source[key] = None
+            pins[key] = (repo, branch, None)
+            source_status[key] = f"FAILED {repo}@{branch}: {e}"
+            report_failure(
+                f"source {key} ({repo}@{branch}) failed, previous entries "
+                f"preserved, other sources still sync: {e}")
 
     selected = []
-    missing = []
+    hard_errors = []
     for pick_index, (source, name) in enumerate(PICKS):
         if name in EXCLUDED:
-            print(f"ERROR: excluded plugin in PICKS: {name}", file=sys.stderr)
-            sys.exit(1)
-        entry = by_source[source].get(name)
-        if entry is None:
-            missing.append(f"{source}:{name}")
+            hard_errors.append(f"excluded plugin in PICKS: {name}")
             continue
-        entry = dict(entry)
-        # Pin the .cs3 URL to the same upstream commit the manifest was
-        # read from (see SOURCES note: jsDelivr branch-cache staleness).
-        repo, branch, sha = pins[source]
-        entry["url"] = pin_url(entry.get("url"), repo, branch, sha)
-        # Alias first so custom-icon lookup uses the final internalName.
-        entry.update(ALIASES.get((source, name), {}))
-        api_names = CUSTOM_API_NAMES.get((source, name))
-        if api_names is not None:
-            entry["apiNames"] = api_names
-        description = DESCRIPTION_OVERRIDES.get((source, name))
-        if description is not None:
-            entry["description"] = description
-        # Approved custom icon always overrides the upstream iconUrl.
-        icon_key = entry.get("internalName")
-        if icon_key in CUSTOM_ICONS:
-            entry["iconUrl"] = CUSTOM_ICONS[icon_key]
+        final_name = final_internal_name(source, name)
+        entry = None
+        problem = None
+        if by_source[source] is None:
+            problem = f"source {source} unavailable"
+        else:
+            upstream = by_source[source].get(name)
+            if upstream is None:
+                problem = f"{source}:{name} missing from upstream manifest"
+            elif upstream.get("version") is None or not upstream.get("url"):
+                problem = f"{source}:{name} upstream entry lacks version/url"
+            else:
+                entry = dict(upstream)
+                # Pin the .cs3 URL to the same upstream commit the
+                # manifest was read from (branch-cache staleness).
+                repo, branch, sha = pins[source]
+                pinned = pin_url(entry.get("url"), repo, branch, sha)
+                if pinned is None:
+                    problem = (f"{source}:{name} .cs3 URL cannot be "
+                               f"commit-pinned: {entry.get('url')}")
+                    entry = None
+                else:
+                    entry["url"] = pinned
+        if entry is None:
+            # Preserve the previous entry exactly; never drop a pick
+            # and never block the other sources for this one.
+            if final_name in old_entries:
+                entry = dict(old_entries[final_name])
+                if by_source[source] is not None:
+                    report_failure(
+                        f"{problem}; previous {final_name} "
+                        f"v{entry.get('version')} preserved")
+            else:
+                hard_errors.append(
+                    f"{problem}; no previous {final_name} entry to preserve")
+                continue
+        else:
+            # Alias first so custom-icon lookup uses the final internalName.
+            entry.update(ALIASES.get((source, name), {}))
+            api_names = CUSTOM_API_NAMES.get((source, name))
+            if api_names is not None:
+                entry["apiNames"] = api_names
+            description = DESCRIPTION_OVERRIDES.get((source, name))
+            if description is not None:
+                entry["description"] = description
+            # Approved custom icon always overrides the upstream iconUrl.
+            icon_key = entry.get("internalName")
+            if icon_key in CUSTOM_ICONS:
+                entry["iconUrl"] = CUSTOM_ICONS[icon_key]
         entry["_source"] = source  # provenance marker, stripped before write
         entry["_pick"] = pick_index
         selected.append(entry)
 
-    if missing:
-        print("ERROR: picks missing from sources:", missing, file=sys.stderr)
+    if hard_errors:
+        for message in hard_errors:
+            print(f"::error::{message}", file=sys.stderr)
+            print(f"ERROR: {message}", file=sys.stderr)
+        print("ERROR: nothing written", file=sys.stderr)
         sys.exit(1)
     internals = [p["internalName"] for p in selected]
     if len(set(internals)) != len(internals):
-        print("ERROR: duplicate internalName in selected:", internals,
+        print(f"::error::duplicate internalName in selected: {internals}",
+              file=sys.stderr)
+        sys.exit(1)
+    if len(selected) != len(PICKS):
+        print(f"::error::selected {len(selected)} != picks {len(PICKS)}",
               file=sys.stderr)
         sys.exit(1)
 
@@ -308,7 +418,8 @@ def main():
         p.pop("_source", None)
         p.pop("_pick", None)
         if p.get("internalName") in EXCLUDED:
-            print(f"ERROR: excluded plugin selected: {p['internalName']}", file=sys.stderr)
+            print(f"::error::excluded plugin selected: {p['internalName']}",
+                  file=sys.stderr)
             sys.exit(1)
 
     plugins_bytes = (json.dumps(selected, ensure_ascii=False, indent=2)
@@ -319,10 +430,50 @@ def main():
 
     for (source, name), p in zip(PICKS, selected):
         ver = p.get("version")
-        prev = old.get(name)
+        prev_entry = old_entries.get(final_internal_name(source, name))
+        prev = prev_entry.get("version") if prev_entry else None
         flag = "" if prev == ver else f"  (was v{prev})" if prev is not None else "  (new)"
         print(f"{source}:{name} v{ver}{flag}")
-    print(f"OK: {len(selected)} plugins written to plugins.json")
+
+    # Per-source summary: always in the log, and in the run's step
+    # summary when running under GitHub Actions.
+    summary_lines = ["", "Per-source sync summary:"]
+    for key in SOURCES:
+        picks = [n for s, n in PICKS if s == key]
+        summary_lines.append(
+            f"- {key}: {source_status[key]} ({len(picks)} picks)")
+    if failures:
+        summary_lines.append(
+            f"RESULT: PARTIAL - {len(failures)} failure(s), previous "
+            "entries preserved for those, other sources updated. "
+            "The workflow will fail this run after committing.")
+    else:
+        summary_lines.append(
+            f"RESULT: OK - all {len(SOURCES)} sources synced fresh, "
+            f"{len(selected)} plugins written to plugins.json")
+    print("\n".join(summary_lines))
+
+    step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if step_summary:
+        with open(step_summary, "a", encoding="utf-8") as f:
+            f.write("## Zayn Play repo sync\n\n")
+            for key in SOURCES:
+                picks = [n for s, n in PICKS if s == key]
+                f.write(f"- **{key}**: {source_status[key]} "
+                        f"({len(picks)} picks)\n")
+            for message in failures:
+                f.write(f"- FAILED: {message}\n")
+            f.write(f"\n{summary_lines[-1]}\n")
+
+    # The workflow commits first, then fails the job when this is true,
+    # so a partial sync is both applied and visibly red - never silent.
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        with open(github_output, "a", encoding="utf-8") as f:
+            f.write(f"sync_failed={'true' if failures else 'false'}\n")
+            failed_sources = ",".join(
+                k for k in SOURCES if by_source[k] is None)
+            f.write(f"failed_sources={failed_sources}\n")
 
 
 if __name__ == "__main__":
