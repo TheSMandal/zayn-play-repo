@@ -17,7 +17,7 @@
     "version": 48,
     "internalName": "CastleTvProvider",
     "description": "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/CastleTvProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/CastleTvProvider.cs3",
     "name": "CastleTvProvider"
   },
   {
@@ -38,7 +38,7 @@
     "version": 2,
     "internalName": "SonyLIVProvider",
     "description": "SonyLIV movies & shows via jio",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/SonyLIVProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/SonyLIVProvider.cs3",
     "name": "SonyLIVProvider"
   },
   {
@@ -59,15 +59,15 @@
     "version": 117,
     "internalName": "CNC Verse",
     "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/CNC Verse.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/CNC Verse.cs3",
     "name": "CNC Verse"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
-    "fileHash": "sha256-278fd9c744f70f0940a7f204cea7a366922c8682a04d8d9d759d7a288167cb35",
+    "fileHash": "sha256-27e7db37323d93cf5207b71c5ed93ce1814e138dc6dcd9bc72aa52772aa27bb4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 94089,
+    "fileSize": 96452,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -77,18 +77,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 57,
+    "version": 58,
     "internalName": "MovieBoxProvider",
     "description": "Multi Language Movies and Series Provider",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/MovieBoxProvider.cs3",
     "name": "MovieBoxProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieBoxProvider.png",
-    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
+    "fileHash": "sha256-fa3d0c934fe4b982079a505752178d4800b6a8da533e9ea717bf9890752cc7a1",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 91776,
+    "fileSize": 94001,
     "status": 1,
     "language": "ta",
     "authors": [
@@ -98,10 +98,10 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 59,
+    "version": 60,
     "internalName": "MovieBoxProviderIN",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieBoxProviderIN.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/MovieBoxProviderIN.cs3",
     "name": "MovieBoxProviderIN"
   },
   {
@@ -149,7 +149,7 @@
     "fileSize": 50030
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/ZDKSerials.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/ZDKSerials.cs3",
     "status": 1,
     "version": 3,
     "name": "ZDKSerials",
@@ -168,7 +168,7 @@
     "fileHash": "sha256-c6ada3fbfdbc6359d2d1b2e86d1d41805e7e5fae54f6cd988ee8e0ebe57d7026"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/WatchDrama.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/WatchDrama.cs3",
     "status": 1,
     "version": 1,
     "name": "WatchDrama",
@@ -190,7 +190,7 @@
     "fileHash": "sha256-fe7469eef18b7f41f1e3b5065da06962af3cf3b31ed3028defe2e7a44946bdb3"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/AllMovieLandProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/AllMovieLandProvider.cs3",
     "status": 1,
     "version": 31,
     "name": "AllMovieLandProvider",
@@ -212,7 +212,7 @@
     "fileHash": "sha256-68e503a462943a6baf79140d5741ec0c72f0a23d07572c3d3e6d5295c4b9420e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/FourKHDHub.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/FourKHDHub.cs3",
     "status": 1,
     "version": 52,
     "name": "FourKHDHub",
@@ -233,7 +233,7 @@
     "fileHash": "sha256-029793e835c9298358ef035d5db02a48ddd63feaf30330ed49ab7e583da7ae26"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/HDhub4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/HDhub4u.cs3",
     "status": 1,
     "version": 68,
     "name": "HDhub4u",
@@ -254,7 +254,7 @@
     "fileHash": "sha256-45bd15b09ca6b948cd6570b813b097f6ec853f809dcbab373cf97c723a4ecf1a"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/Movies4u.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/Movies4u.cs3",
     "status": 1,
     "version": 30,
     "name": "Movies4u",
@@ -275,7 +275,7 @@
     "fileHash": "sha256-46c98fc8ee262ec4d9ab487fd8fb6c7d8166934a8a7d45233094039bc9d2ab21"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/Hdmovie2.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/Hdmovie2.cs3",
     "status": 1,
     "version": 13,
     "name": "Hdmovie2",
@@ -315,11 +315,11 @@
     "version": 37,
     "internalName": "MLSBDProvider",
     "description": "The largest movie link store in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MLSBDProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/MLSBDProvider.cs3",
     "name": "MLSBDProvider"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/BanglaPlex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/BanglaPlex.cs3",
     "status": 1,
     "version": 12,
     "name": "BanglaPlex",
@@ -340,7 +340,7 @@
     "fileHash": "sha256-79b11d8524ef09dc22bbd074d4cf71bcb4f1c34060fd4df175df870a91a8662b"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/MoviesDrive.cs3",
     "status": 1,
     "version": 43,
     "name": "MoviesDrive",
@@ -364,7 +364,7 @@
     "fileHash": "sha256-8eb403454b104f0f9950f8e4e6258857522388395d3bd94de71290e81a445b6e"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/MultiMoviesProvider.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/MultiMoviesProvider.cs3",
     "status": 1,
     "version": 59,
     "name": "MultiMoviesProvider",
@@ -386,7 +386,7 @@
     "fileHash": "sha256-ab25cb77ff663b28cc45ed8792a5c9844a37bb32de73919466c437a5c2de551b"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/DudeFilms.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/DudeFilms.cs3",
     "status": 1,
     "version": 21,
     "name": "DudeFilms",
@@ -407,7 +407,7 @@
     "fileHash": "sha256-599c4a38590b811144d0d1bf735c3683682819fa4c6e11265ddde27899f10416"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/AniVortex.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/AniVortex.cs3",
     "status": 1,
     "version": 22,
     "name": "AniVortex",
@@ -431,7 +431,7 @@
     "fileHash": "sha256-70d185357da37694833e8265846c39e14526278507fbb388ce13852ba95a6269"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/MovieNestBD.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/MovieNestBD.cs3",
     "status": 1,
     "version": 8,
     "name": "MovieNestBD",
@@ -453,7 +453,7 @@
     "fileHash": "sha256-c582dcbd0964e945550b7bc683c95996ed6cf19ab80586ab8f9d3e10779f79db"
   },
   {
-    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/56fe5bc4bbbcbf1e4a3f9586e491f61ff194dc16/StreamPlay.cs3",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/24894ba3617033dac8451683316aaa56318913c8/StreamPlay.cs3",
     "status": 1,
     "version": 778,
     "name": "StreamPlay",
@@ -483,10 +483,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/MovieLinkBDProvider.png",
-    "fileHash": "sha256-0aed7f8078304190bf60d0b41870188230131e1bcce9b4ecb8dfe3983d4fcb64",
+    "fileHash": "sha256-a160fa55c9e12848527a7f96ce1e39de8bd1c6acf82d80b94d88c5f4340c9c5d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 64686,
+    "fileSize": 64843,
     "status": 1,
     "language": "bn",
     "authors": [
@@ -498,10 +498,10 @@
       "AnimeMovie",
       "AsianDrama"
     ],
-    "version": 29,
+    "version": 30,
     "internalName": "MovieLinkBDProvider",
     "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
-    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/9d1a6bccb5f04342a864e15da4378881e275f92a/MovieLinkBDProvider.cs3",
+    "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/168b2d542a8ceb9a18277c980ea2f5eea6c70c2c/MovieLinkBDProvider.cs3",
     "name": "MovieLinkBDProvider"
   },
   {
@@ -554,16 +554,16 @@
     "fileHash": "sha256-2a229d6d0367c12ddad390c54818cf664365871b20fbe4cd70dcedf35c3cf71e"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/cfd7be2332ed1b5bef5962ae24722cfe10d3b3a2/JustPlay.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/8e71a2c0444011c20be05578dc57299983304ef2/JustPlay.cs3",
     "status": 1,
-    "version": 65,
+    "version": 66,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 745814,
+    "fileSize": 754167,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -572,10 +572,10 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/JustPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-4ce4bc64e233b57c67d8cbd7a5e3d6f341b45dccc4953101e5f2af88daf276e9"
+    "fileHash": "sha256-def5736050fe35afd1e568ceb0d5a001a7aa3f1e75e168b4f83bc431420883ee"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/DesireMovies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/DesireMovies.cs3",
     "status": 1,
     "version": 1,
     "name": "DesireMovies",
@@ -596,7 +596,7 @@
     "fileHash": "sha256-eb6884470bb9a6d7fe7f57d8b2e0a26c4b1b68c4b0e2584a7cc14fb9a6ed50a0"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/FilmFly.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/FilmFly.cs3",
     "status": 1,
     "version": 28,
     "name": "FilmyFly",
@@ -618,7 +618,7 @@
     "fileHash": "sha256-2548ad4e714735c3cba6ef36d0add34063cdcf10bfc250a2c2a71771dd1087e3"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/India4Movies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/India4Movies.cs3",
     "status": 1,
     "version": 2,
     "name": "India4Movies",
@@ -639,7 +639,7 @@
     "fileHash": "sha256-0fd9015b8d1fb524ca990b14395bde778000324f90d5336d4fa7fac13bdbb7cc"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/Joya9.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/Joya9.cs3",
     "status": 1,
     "version": 3,
     "name": "Joya9Tv",
@@ -661,7 +661,7 @@
     "fileHash": "sha256-f5146189f60bfe296a83a944933329b584e0826b5a9a34a1763ce8706802441c"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/MoviesDrive.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/MoviesDrive.cs3",
     "status": 1,
     "version": 19,
     "name": "MoviesDrive Hindi",
@@ -683,7 +683,7 @@
     "fileHash": "sha256-d0fccdd07a0c99d0ad923b35b64d123c537271588d1eb4e906979bb6fa56db3a"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/StreamHubOne.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/StreamHubOne.cs3",
     "status": 1,
     "version": 109,
     "name": "StreamHub One",
@@ -710,7 +710,7 @@
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/The Movie Flix.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/The Movie Flix.cs3",
     "status": 1,
     "version": 31,
     "name": "TheMoviesFlix",
@@ -732,7 +732,7 @@
     "fileHash": "sha256-630bb1797fc0fa719ca47ad4a89bcbf4a154929e3e2dac5cf671e86d63e4347d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/f64bdeb16d94555734b9740bc41a0f5ef825af2f/vegamovies.cs3",
+    "url": "https://raw.githubusercontent.com/Faisal0786/Desi/9f4baeab5b3130e1f37d6765b7553c22d7a32a1e/vegamovies.cs3",
     "status": 1,
     "version": 21,
     "name": "VegaMovies",
