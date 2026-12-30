@@ -560,16 +560,16 @@
     "fileHash": "sha256-2a229d6d0367c12ddad390c54818cf664365871b20fbe4cd70dcedf35c3cf71e"
   },
   {
-    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/17c9fc8cc8c6ece2a50d34d48b3db211ffc890ff/JustPlay.cs3",
+    "url": "https://raw.githubusercontent.com/KSHITIJ8473/raghav/0bf549818dc701bf907795e8992a8be9ea24dea5/JustPlay.cs3",
     "status": 1,
-    "version": 71,
+    "version": 72,
     "name": "JustPlay",
     "internalName": "JustPlay",
     "authors": [
       "KSHITIJ8473"
     ],
     "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 770186,
+    "fileSize": 770976,
     "repositoryUrl": "https://github.com/KSHITIJ8473/raghav",
     "language": "en",
     "tvTypes": [
@@ -578,7 +578,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/icons/JustPlay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-1eac657f5edcd27b05bdaa0830315cef5acfdcd723692829fa8e72fb229c215d"
+    "fileHash": "sha256-8a3ed748e8a5ed94328a851cd1bbf75a4ac7ec8f7bcf2e499e22a348edad80e1"
   },
   {
     "url": "https://raw.githubusercontent.com/Faisal0786/Desi/65194c536e5cfc74305a6d749ea3a9a587893032/DesireMovies.cs3",
